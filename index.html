@@ -719,6 +719,78 @@ details.memo summary::-webkit-details-marker{display:none}
  .arb-cols{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
  .c8 p{font-size:11px}.c8 .em{font-size:24px}.c8>div{min-height:96px}
 }
+/* ===== Séance 7 : dashboard ===== */
+.d7an{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:900px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.d7an>div{padding:10px 16px;border-top:1px solid var(--line);font-size:15px;line-height:1.4}
+.d7an>div:nth-child(-n+2){border-top:0;background:var(--soft);font-weight:800}
+.d7an>div:nth-child(odd){border-right:1px solid var(--line)}
+.d7kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;max-width:980px}
+.d7kpi>div{background:var(--soft);border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.4}
+.d7kpi b{display:block;font-size:15px;margin-bottom:4px;color:var(--deep)}
+.d7kpi .no{color:#B42318;text-decoration:line-through}
+.d7ch{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;max-width:980px}
+.d7ch>div{border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:#fff}
+.d7ch b{display:block;font-size:14px}
+.d7ch small{display:block;color:var(--muted);font-weight:600;font-size:13px;margin-bottom:8px}
+.d7ch svg{display:block;width:100%;height:46px}
+.d7db{max-width:980px;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden;box-shadow:0 10px 30px rgba(18,21,31,.06)}
+.d7top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--soft)}
+.d7top h4{margin:0;font-size:15px;font-weight:800}
+.d7chips{display:flex;flex-wrap:wrap;gap:6px}
+.d7chips button{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;min-height:32px}
+.d7chips button[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
+.d7body{padding:16px;display:grid;gap:14px}
+.d7cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.d7card{border:1px solid var(--line);border-radius:14px;padding:12px 14px;transition:background .25s}
+.d7card small{display:block;color:var(--muted);font-weight:700;font-size:13px}
+.d7card b{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1;margin:4px 0}
+.d7card span{font-size:13px;font-weight:700}
+.d7up{color:#12A150}.d7dn{color:#B42318}
+.d7flash{background:var(--tint)}
+.d7bars{border:1px solid var(--line);border-radius:14px;padding:12px 14px;position:relative}
+.d7bars small{color:var(--muted);font-weight:700;font-size:13px}
+.d7bw{display:flex;align-items:flex-end;gap:12px;height:150px;margin-top:10px;border-bottom:1px solid var(--line)}
+.d7bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;cursor:pointer;position:relative;background:none;border:0;padding:0;font:inherit}
+.d7bar i{display:block;width:100%;max-width:64px;background:color-mix(in srgb,var(--c) 30%,#fff);border-radius:6px 6px 0 0;transition:height .35s,background .15s}
+.d7bar:hover i,.d7bar:focus-visible i{background:var(--c)}
+.d7bar em{position:absolute;top:-4px;font-style:normal;font-size:12px;font-weight:800;background:var(--ink);color:#fff;border-radius:6px;padding:2px 6px;opacity:0;transition:opacity .15s;pointer-events:none;white-space:nowrap}
+.d7bar:hover em,.d7bar:focus-visible em{opacity:1}
+.d7lx{display:flex;gap:12px;margin-top:6px}
+.d7lx span{flex:1;text-align:center;font-size:12px;color:var(--muted);font-weight:700}
+.d7state{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:var(--ink);color:#E3E6EF;border-radius:12px;padding:10px 14px;line-height:1.6}
+.d7state b{color:#FFD166;font-weight:700}
+.d7state i{color:#8BE9B4;font-style:normal}
+.d7lg{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:980px}
+.d7lg>div{border-radius:16px;padding:14px 16px}
+.d7lg h4{margin:0 0 6px;font-size:16px;font-weight:800}
+.d7lg ul{margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.5}
+.d7loc{background:var(--p2t)}.d7glo{background:var(--p3t)}
+.d7th{display:grid;gap:8px;max-width:900px}
+.d7th button{font:inherit;text-align:left;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start;border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 14px;cursor:pointer}
+.d7th button b{font-size:15px}
+.d7th button .v{grid-column:2;font-size:14px;color:var(--muted);font-weight:600;display:none}
+.d7th button.on .v{display:block}
+.d7th button .t{width:26px;height:26px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:13px;grid-row:span 2}
+.d7th button.on.k .t{background:var(--p2);color:#fff}
+.d7th button.on.x .t{background:#B42318;color:#fff}
+.d7st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:980px}
+.d7st>div{border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff;min-height:132px;display:flex;flex-direction:column;gap:6px}
+.d7st small{font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.d7st .big{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
+.d7sk{height:12px;border-radius:6px;background:linear-gradient(90deg,#EDEFF5 25%,#F7F8FB 50%,#EDEFF5 75%);background-size:200% 100%;animation:d7sh 1.2s infinite linear}
+@keyframes d7sh{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.d7sk{animation:none}.d7bar i{transition:none}}
+.d7st p{margin:0;font-size:13px;line-height:1.4;font-weight:600}
+.d7st .btn7{align-self:flex-start;font-size:12px;font-weight:800;border-radius:8px;padding:4px 10px;background:var(--tint);color:var(--deep)}
+.d7fl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:980px;margin:6px 0 14px}
+.d7fl>span{border-radius:12px;padding:10px 12px;font-weight:700;font-size:14px;line-height:1.3;background:var(--soft)}
+.d7fl>span small{display:block;font-weight:600;color:var(--muted);font-size:12px}
+.d7fl>i{font-style:normal;font-weight:800;color:var(--muted)}
+.d7fl .v7{background:var(--p4t)}
+.d7rc{margin:0;padding-left:22px;display:grid;gap:10px;max-width:900px;font-size:15px;line-height:1.5}
+.d7rc kbd{font-family:inherit;font-size:13px;font-weight:700;background:var(--soft);border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px}
+@media (max-width:900px){.d7st{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.d7an{grid-template-columns:1fr}.d7an>div:nth-child(odd){border-right:0}.d7an>div:nth-child(2){display:none}.d7an>div:nth-child(even){background:var(--tint)}.d7cards{grid-template-columns:1fr}.d7lg{grid-template-columns:1fr}.d7st{grid-template-columns:1fr}.d7bw{gap:6px}}
 </style>
 </head>
 <body>
@@ -796,7 +868,35 @@ const S = [
   "Fais le test du plissement d’yeux : l’élément principal doit rester visible. Puis le test de cohérence : sélectionne toute la frame et vérifie dans « Selection colors » qu’aucune couleur ne sort de la charte, ni aucune taille de texte."],
  livx:"Il compte pour l’évaluation continue (30 % de la note) et devient la base de ton projet final (50 %).",
  liv:"la page « Charte » et la page « S5 » avec la Home v1 de ton app (projet fil rouge).",ret:"Une charte se construit une fois et s’applique partout : c’est elle qui rend l’interface cohérente.",pi:"Choisir une couleur « à l’œil » en cours de route : la cohérence casse sans qu’on s’en rende compte.",av:"Garde ton fichier ouvert : à la prochaine séance, tu structures le parcours de ton app (user flow et wireframes). Relis ton problème (S2) et tes 3 opportunités (S4)."},
-{p:"c",t:"Du problème aux wireframes",acc:"Tu as un persona, un problème et une Home. Mais sais-tu par quels écrans ton utilisateur passe pour réussir sa tâche ?", q:["Pourquoi dessine-t-on des wireframes en gris, sans couleur ni image ?",["Parce que Figma est plus rapide en gris","Pour valider la structure et le parcours avant de s’occuper du style","Parce que la charte n’est pas encore prête"],1,"Le gris oblige à juger l’essentiel : ce qu’il y a sur l’écran, dans quel ordre, et comment on passe à l’écran suivant. Le style viendra après, et il sera plus facile à appliquer."], cours:[["Crazy 8","Une méthode rendue célèbre par Jake Knapp et l’équipe de Google Ventures, dans les « Design Sprints » (livre <i>Sprint</i>, 2016). On dessine 8 idées en 8 minutes sur une feuille pliée en 8. Elle sert à sortir des idées évidentes : les meilleures arrivent souvent après la troisième."],["MoSCoW","Imaginée par Dai Clegg chez Oracle en 1994 pour livrer les projets à temps. On classe chaque fonction : <b>M</b>ust (indispensable), <b>S</b>hould (importante), <b>C</b>ould (bonus), <b>W</b>on’t (pas maintenant). Elle sert à choisir ce qu’on construit en premier."],["L’arborescence","Elle vient de l’architecture de l’information, une expression lancée par Richard Saul Wurman en 1976. C’est la carte de toutes les pages de l’app et de leurs liens, comme le plan d’un bâtiment. Elle répond à : « Où se trouve chaque chose ? »"],["Le user flow","Il descend des organigrammes (process charts) inventés par Frank et Lillian Gilbreth en 1921 pour décrire le travail à l’usine. C’est le chemin pas à pas d’une tâche : actions, décisions, erreurs. Il répond à : « Comment je termine ma tâche ? »"],["Le wireframe","Le mot vient de la 3D, où un modèle « fil de fer » montre la forme d’un objet sans sa matière. En UX, c’est un écran en niveaux de gris. Il sert à valider la structure d’un écran avant d’y mettre les couleurs et les images."]], cx:s=>cours6(s), blocks:[ {k:"w",t:"Échauffement",m:5}, {k:"c",t:"Cours",m:15,sub:"10 minutes de théorie avec les exemples de l’app SalleLibre, puis 5 minutes pour lancer ton Crazy 8. Pendant le cours, pense à la tâche principale de ton projet fil rouge : celle que ton persona fera le plus souvent."}, {k:"a",t:"Atelier A · Idées et flow",h:"Atelier A : des idées au user flow",m:60,from:0,to:5,sub:"Tu pars de ce que tu as trouvé aux séances 2 et 4 (ton problème et tes 3 opportunités) pour décider quoi construire. Tout se fait dans FigJam, sur ton tableau d’atelier. Garde sous les yeux les exemples SalleLibre du cours (parties 1 à 4). Coche chaque étape quand elle est terminée."}, {k:"p",t:"Pause",m:10}, {k:"b",t:"Atelier B · Wireframes",h:"Atelier B : les wireframes",m:70,from:5,to:10,sub:"Tu dessines dans Figma les écrans de ton flow, en suivant les 8 règles et le résultat SalleLibre de la partie 5 du cours. Coche chaque étape quand elle est terminée."}, {k:"r",t:"Restitution",m:20,sub:"10 minutes en binôme : chacun suit le flow de l’autre, écran par écran, sans aucune explication. Là où il bloque, il y a une friction. Puis 10 minutes tous ensemble : 2 ou 3 flows projetés et commentés."}], tp:["Relis ta phrase « [Persona] a besoin de… parce que… » (S2) et tes 3 opportunités (S4). Écris en haut de ton tableau FigJam la tâche principale de ton app, en un verbe : « Réserver une salle », « Commander un repas »…", "Fais un Crazy 8 sur papier : plie une feuille en 8 et dessine 8 idées d’écrans ou de fonctions en 8 minutes, une minute par case. Photographie-la et colle-la dans FigJam.", "Écris un post-it par fonction imaginée, puis range-les en 4 colonnes MoSCoW : Must, Should, Could, Won’t. Garde 3 Must au maximum : ce sont elles que tu dessines jusqu’au projet final.", "Dessine l’arborescence de ton app : le nom de l’app en haut, puis les pages principales (celles de ta barre d’onglets), puis sous chacune ses pages de détail.", "Trace le user flow de ta tâche principale avec les formes du cours : une pastille noire pour le début et la fin, un rectangle violet par action, un losange bleu par décision. Ajoute au moins un cas d’erreur (champ vide, créneau déjà pris…) et ce qui se passe ensuite.", "Dans ton fichier Figma, crée une page « S6 ». Ajoute une frame de 390×844 par écran important de ton flow (5 environ) et nomme-les comme dans le flow : « 01 Accueil », « 02 Salles libres »…", "Dessine chaque wireframe en niveaux de gris uniquement : un rectangle barré d’une croix pour chaque image, des rectangles pour les boutons et les champs, des lignes grises pour les textes longs. Écris les vrais titres et les vrais textes des boutons (pas de « lorem ipsum »).", "Garde la même structure partout : l’en-tête en haut, la barre d’onglets en bas, l’action principale dans la zone du pouce (séance 3), 16 px de marge sur les côtés.", "Relie tes wireframes avec des flèches (outil Connecteur ou flèches simples) pour reproduire ton user flow, et écris sur chaque flèche l’action qui la déclenche (« Tape sur Réserver »).", "Compare ta Home v1 (S5) avec ton flow : la tâche principale est-elle accessible en un geste depuis l’accueil ? Note sur la page S6, dans un post-it, ce qu’il faudra changer sur ta Home à la prochaine séance."], liv:"la page FigJam (Crazy 8, tableau MoSCoW, arborescence, user flow) et la page « S6 » avec tes wireframes reliés.",ret:"On décide quoi construire et dans quel ordre avant de soigner le style. Un flow clair et des wireframes simples évitent de redessiner dix fois des écrans en couleur.",pi:"Dessiner des wireframes déjà en couleur et pleins de détails : on passe une heure sur le style alors que le parcours n’est pas encore validé.",av:"Relis ta page Charte : à la prochaine séance, tu transformes tes boutons, champs et cartes en composants Figma réutilisables."}
+{p:"c",t:"Du problème aux wireframes",acc:"Tu as un persona, un problème et une Home. Mais sais-tu par quels écrans ton utilisateur passe pour réussir sa tâche ?", q:["Pourquoi dessine-t-on des wireframes en gris, sans couleur ni image ?",["Parce que Figma est plus rapide en gris","Pour valider la structure et le parcours avant de s’occuper du style","Parce que la charte n’est pas encore prête"],1,"Le gris oblige à juger l’essentiel : ce qu’il y a sur l’écran, dans quel ordre, et comment on passe à l’écran suivant. Le style viendra après, et il sera plus facile à appliquer."], cours:[["Crazy 8","Une méthode rendue célèbre par Jake Knapp et l’équipe de Google Ventures, dans les « Design Sprints » (livre <i>Sprint</i>, 2016). On dessine 8 idées en 8 minutes sur une feuille pliée en 8. Elle sert à sortir des idées évidentes : les meilleures arrivent souvent après la troisième."],["MoSCoW","Imaginée par Dai Clegg chez Oracle en 1994 pour livrer les projets à temps. On classe chaque fonction : <b>M</b>ust (indispensable), <b>S</b>hould (importante), <b>C</b>ould (bonus), <b>W</b>on’t (pas maintenant). Elle sert à choisir ce qu’on construit en premier."],["L’arborescence","Elle vient de l’architecture de l’information, une expression lancée par Richard Saul Wurman en 1976. C’est la carte de toutes les pages de l’app et de leurs liens, comme le plan d’un bâtiment. Elle répond à : « Où se trouve chaque chose ? »"],["Le user flow","Il descend des organigrammes (process charts) inventés par Frank et Lillian Gilbreth en 1921 pour décrire le travail à l’usine. C’est le chemin pas à pas d’une tâche : actions, décisions, erreurs. Il répond à : « Comment je termine ma tâche ? »"],["Le wireframe","Le mot vient de la 3D, où un modèle « fil de fer » montre la forme d’un objet sans sa matière. En UX, c’est un écran en niveaux de gris. Il sert à valider la structure d’un écran avant d’y mettre les couleurs et les images."]], cx:s=>cours6(s), blocks:[ {k:"w",t:"Échauffement",m:5}, {k:"c",t:"Cours",m:15,sub:"10 minutes de théorie avec les exemples de l’app SalleLibre, puis 5 minutes pour lancer ton Crazy 8. Pendant le cours, pense à la tâche principale de ton projet fil rouge : celle que ton persona fera le plus souvent."}, {k:"a",t:"Atelier A · Idées et flow",h:"Atelier A : des idées au user flow",m:60,from:0,to:5,sub:"Tu pars de ce que tu as trouvé aux séances 2 et 4 (ton problème et tes 3 opportunités) pour décider quoi construire. Tout se fait dans FigJam, sur ton tableau d’atelier. Garde sous les yeux les exemples SalleLibre du cours (parties 1 à 4). Coche chaque étape quand elle est terminée."}, {k:"p",t:"Pause",m:10}, {k:"b",t:"Atelier B · Wireframes",h:"Atelier B : les wireframes",m:70,from:5,to:10,sub:"Tu dessines dans Figma les écrans de ton flow, en suivant les 8 règles et le résultat SalleLibre de la partie 5 du cours. Coche chaque étape quand elle est terminée."}, {k:"r",t:"Restitution",m:20,sub:"10 minutes en binôme : chacun suit le flow de l’autre, écran par écran, sans aucune explication. Là où il bloque, il y a une friction. Puis 10 minutes tous ensemble : 2 ou 3 flows projetés et commentés."}], tp:["Relis ta phrase « [Persona] a besoin de… parce que… » (S2) et tes 3 opportunités (S4). Écris en haut de ton tableau FigJam la tâche principale de ton app, en un verbe : « Réserver une salle », « Commander un repas »…", "Fais un Crazy 8 sur papier : plie une feuille en 8 et dessine 8 idées d’écrans ou de fonctions en 8 minutes, une minute par case. Photographie-la et colle-la dans FigJam.", "Écris un post-it par fonction imaginée, puis range-les en 4 colonnes MoSCoW : Must, Should, Could, Won’t. Garde 3 Must au maximum : ce sont elles que tu dessines jusqu’au projet final.", "Dessine l’arborescence de ton app : le nom de l’app en haut, puis les pages principales (celles de ta barre d’onglets), puis sous chacune ses pages de détail.", "Trace le user flow de ta tâche principale avec les formes du cours : une pastille noire pour le début et la fin, un rectangle violet par action, un losange bleu par décision. Ajoute au moins un cas d’erreur (champ vide, créneau déjà pris…) et ce qui se passe ensuite.", "Dans ton fichier Figma, crée une page « S6 ». Ajoute une frame de 390×844 par écran important de ton flow (5 environ) et nomme-les comme dans le flow : « 01 Accueil », « 02 Salles libres »…", "Dessine chaque wireframe en niveaux de gris uniquement : un rectangle barré d’une croix pour chaque image, des rectangles pour les boutons et les champs, des lignes grises pour les textes longs. Écris les vrais titres et les vrais textes des boutons (pas de « lorem ipsum »).", "Garde la même structure partout : l’en-tête en haut, la barre d’onglets en bas, l’action principale dans la zone du pouce (séance 3), 16 px de marge sur les côtés.", "Relie tes wireframes avec des flèches (outil Connecteur ou flèches simples) pour reproduire ton user flow, et écris sur chaque flèche l’action qui la déclenche (« Tape sur Réserver »).", "Compare ta Home v1 (S5) avec ton flow : la tâche principale est-elle accessible en un geste depuis l’accueil ? Note sur la page S6, dans un post-it, ce qu’il faudra changer sur ta Home à la prochaine séance."], liv:"la page FigJam (Crazy 8, tableau MoSCoW, arborescence, user flow) et la page « S6 » avec tes wireframes reliés.",ret:"On décide quoi construire et dans quel ordre avant de soigner le style. Un flow clair et des wireframes simples évitent de redessiner dix fois des écrans en couleur.",pi:"Dessiner des wireframes déjà en couleur et pleins de détails : on passe une heure sur le style alors que le parcours n’est pas encore validé.",av:"Relis ta page Charte : à la prochaine séance, tu transformes tes boutons, champs et cartes en composants Figma réutilisables."},
+{p:"c",t:"Dashboard : concevoir pour décider",acc:"Pourquoi une voiture a-t-elle un tableau de bord, et pas un tableur ?",
+ q:["Pourquoi une voiture a-t-elle un tableau de bord, et pas un tableur ?",["Parce qu’un tableur coûte plus cher à installer","Parce que le conducteur doit décider vite : on ne lui montre que ce qui déclenche une action","Parce qu’il n’y a pas assez de place derrière le volant"],1,"Un tableau de bord sert à décider en temps réel. Il cache la mécanique et ne montre que ce qui compte maintenant. Un dashboard de données fait la même chose : il cache les calculs et ne montre que ce qui fait agir."],
+ cours:[["Un dashboard, pas un tableur","Un dashboard est une interface dont l’utilisateur est quelqu’un qui doit <b>décider</b>. Tout ce que tu sais déjà s’applique : persona, heuristiques, charte, wireframes."],
+  ["État, logique, vues","Un dashboard est un petit système. L’<b>état</b> : les filtres choisis, la « mémoire ». La <b>logique</b> : les calculs qui changent avec l’état. Les <b>vues</b> : les cartes et les graphiques. Dans Figma : variables, actions, composants."],
+  ["Local ou global ?","Un état <b>local</b> ne touche qu’une vue (survoler une barre pour voir sa valeur). Un état <b>global</b> change tout le dashboard (choisir un bâtiment). L’emplacement du contrôle doit le dire."],
+  ["Le théâtre de l’interactivité","Ajouter des filtres « parce qu’on peut » crée du bruit (loi de Hick, heuristique du design minimaliste). Règle d’or : <b>une interaction doit changer une décision</b>, sinon on la supprime."]],
+ cx:s=>cours7(s), init:()=>init7(),
+ blocks:[
+  {k:"w",t:"Échauffement",m:10},
+  {k:"c",t:"Cours",m:30,sub:"25 minutes de théorie avec le dashboard d’administration de SalleLibre, l’app inventée de la séance 6, puis 5 minutes de croquis papier. Pendant le cours, pense à <b>ton</b> app : qui la pilote, et que doit-il décider chaque matin ?"},
+  {k:"a",t:"Atelier A · Décisions et structure",h:"Atelier A : des décisions au wireframe",m:50,from:0,to:5,sub:"Tu conçois le dashboard d’administration de <b>ton app</b> (projet fil rouge). On commence par les décisions, jamais par les graphiques. FigJam pour réfléchir, Figma pour le wireframe. Coche chaque étape quand elle est terminée."},
+  {k:"p",t:"Pause",m:10},
+  {k:"b",t:"Atelier B · Dashboard interactif",h:"Atelier B : le dashboard interactif",m:60,from:5,to:10,sub:"Tu passes en haute fidélité avec ta charte, puis tu rends le dashboard vivant : un filtre global qui change toutes les vues, un survol local et les états de chargement et de vide. Garde sous les yeux la partie 6 du cours. Coche chaque étape quand elle est terminée."},
+  {k:"r",t:"Restitution",m:20,sub:"10 minutes en binôme : <b>test des 5 secondes</b>. Montre ton dashboard 5 secondes, cache-le, et demande « Qu’est-ce qui va bien ? Qu’est-ce qui va mal ? ». Puis le <b>contrôle du théâtre</b> : ton binôme désigne un filtre à supprimer, tu dois défendre la décision qu’il change. 10 minutes tous ensemble : 2 ou 3 dashboards projetés."}],
+ tp:["Dans FigJam, crée un tableau « Dashboard ». Écris le persona qui <b>pilote</b> ton app (pas celui qui l’utilise) : son rôle, et la question qu’il se pose chaque matin. Exemple SalleLibre : « Moussa, responsable logistique : faut-il ouvrir plus de salles cette semaine ? »",
+  "Écris les 3 décisions qu’il doit prendre. Sous chacune, un post-it KPI en une phrase : « Si [ce chiffre] [monte / baisse], alors je [fais quoi] ». Un KPI sans « alors je… » est barré.",
+  "Pour chaque KPI, choisis la forme avec le tableau de la partie 2 du cours (carte chiffre, courbe, barres, tableau). Fais un croquis papier de 5 minutes : où va chaque bloc ? Photographie-le et colle-le dans FigJam.",
+  "Dans Figma, crée une page « S7 » et une frame 1440×1024 nommée « Dashboard ». Ajoute une grille de 12 colonnes (marges 32 px, gouttières 24 px) : sélectionne la frame, puis « + » à côté de Layout grid.",
+  "Dessine le wireframe en gris : barre latérale (240 px), barre de filtres globaux en haut, une rangée de 3 ou 4 cartes KPI, 2 graphiques, un tableau. Le KPI le plus important va en haut à gauche, là où l’œil commence (lecture en F).",
+  "Crée une collection de variables « Dataviz » (panneau Local variables) avec les couleurs de ta charte : 1 couleur pour la série à mettre en avant, 1 gris pour le reste, vert et rouge pour les tendances. Pas plus de 3 couleurs plus le gris. Vérifie le contraste (4,5:1 pour les textes).",
+  "Crée le composant « Carte KPI » en Auto Layout : libellé 14 px, chiffre 32 px en chiffres tabulaires (réglages du texte, Details, Numbers : Tabular), tendance en dessous. Ajoute les variantes Tendance = Hausse / Baisse / Stable et État = Normal / Chargement / Vide.",
+  "Crée le composant « Graphique barres » : des rectangles dans un Auto Layout horizontal, aligné en bas. Fais une variante par valeur de ton filtre global (Tous, A, B…). Crée une variable texte <b>filtre</b> = « Tous » et lie-la à la propriété de variante de chaque instance (icône variable à côté de la propriété).",
+  "Dessine les puces de filtre dans la barre du haut. Onglet Prototype : sur chaque puce, On click → Set variable → filtre = sa valeur. Lance la présentation : toutes les vues liées doivent changer ensemble. Ajoute un survol local sur une barre : variante Survol avec une infobulle, interaction While hovering → Change to.",
+  "Contrôle du théâtre : pour chaque filtre et chaque graphique, écris en commentaire Figma la décision qu’il change, et supprime ceux qui n’en changent aucune. Place enfin une carte en état Chargement et une en état Vide, avec un message qui dit quoi faire."],
+ liv:"le tableau FigJam « Dashboard » (persona pilote, 3 décisions, KPI) et la page « S7 » avec ton dashboard interactif (filtre global, survol local, états chargement et vide).",
+ ret:"Un dashboard répond à des décisions, pas à la curiosité. Chaque chiffre, chaque graphique et chaque filtre doit pouvoir changer une action. L’état, la logique et les vues doivent être coordonnés : dans Figma, ce sont les variables, les actions et les composants.",
+ pi:"Commencer par les graphiques, ou ajouter des filtres « parce qu’on peut » : c’est du théâtre. L’utilisateur se noie et ne sait plus ce qui compte.",
+ av:"Fais le test des 5 secondes avec une personne de ton entourage : peut-elle dire si « tout va bien » ? Note ce qu’elle a cherché sans le trouver, et corrige ton dashboard avant la prochaine séance."}
 ];
 
 /* ===== Séance 6 : le cours, avec les exemples de l’app inventée « SalleLibre » ===== */
@@ -918,6 +1018,116 @@ function cours6(s){
   <nav class="plan" aria-label="Plan du cours" style="margin-top:22px">${plan.map((p,k)=>`<a href="#${p[0]}"><b>${k+1}</b><span>${p[1]}</span><small>${p[2]}</small></a>`).join("")}</nav>
   ${c8Block()}${moscowBlock()}${arboBlock()}${flowBlock()}${wfBlock()}
   <div class="defi" style="margin-top:28px"><b>✏️ À toi · 5 min</b>Plie une feuille en 8, lance un minuteur de 8 minutes et commence ton Crazy 8 pour la tâche principale de ton app. Tu le termineras au début de l’atelier A.</div>`;
+}
+
+/* ===== Séance 7 : dashboard, avec le back-office de l’app inventée « SalleLibre » ===== */
+const nt7=(n,id,kick,title)=>nt6(n,id,kick,title);
+/* 1. L’analogie de la voiture */
+function an7Block(){
+  const A=[["Conçu pour décider en temps réel","Conçu pour piloter en continu"],["Montre seulement ce qui compte maintenant","Montre seulement ce qui déclenche une action"],["Cache la mécanique","Cache les calculs, les bases de données, les modèles"],["Réagit au contexte (alerte, vitesse…)","Réagit à l’utilisateur : filtres, sélections, état"]];
+  return `${nt7(1,"n7-1","Une analogie","Le tableau de bord de la voiture")}
+  <p class="stmt">Un dashboard n’est pas un tableur joli : c’est un outil pour décider.</p>
+  <div class="d7an"><div>🚗 Tableau de bord de voiture</div><div>📊 Dashboard de données</div>${A.map(a=>`<div>${a[0]}</div><div>${a[1]}</div>`).join("")}</div>
+  <p class="note">La vision naïve : « des KPI et des graphiques rangés sur une page ». La réalité : un environnement où les vues, l’état et les interactions sont coordonnés pour réduire la charge mentale. C’est exactement le travail de l’UX.</p>
+  </div>`;
+}
+/* 2. Des décisions aux KPI, puis à la forme */
+function kpi7Block(){
+  const K=[["Faut-il ouvrir plus de salles ?","Taux d’occupation : si > 85 %, alors j’ouvre une salle de plus."],["Où sont les réservations perdues ?","Taux de non-présentation : si > 15 %, alors j’active le rappel 10 min avant."],["Quand renforcer le ménage ?","Réservations par créneau : le pic dit à quelle heure envoyer l’équipe."]];
+  const svg={kpi:`<svg viewBox="0 0 120 46"><text x="0" y="30" font-size="28" font-weight="800" fill="currentColor">72 %</text><text x="0" y="44" font-size="10" fill="#12A150" font-weight="700">▲ +6 pts</text></svg>`,
+   line:`<svg viewBox="0 0 120 46"><polyline points="2,38 22,30 42,33 62,20 82,24 102,10 118,12" fill="none" stroke="var(--c)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+   bar:`<svg viewBox="0 0 120 46"><rect x="0" y="2" width="110" height="8" rx="3" fill="var(--c)"/><rect x="0" y="14" width="80" height="8" rx="3" fill="#C9CEDB"/><rect x="0" y="26" width="58" height="8" rx="3" fill="#C9CEDB"/><rect x="0" y="38" width="34" height="8" rx="3" fill="#C9CEDB"/></svg>`,
+   part:`<svg viewBox="0 0 120 46"><rect x="0" y="16" width="70" height="14" rx="3" fill="var(--c)"/><rect x="72" y="16" width="30" height="14" rx="3" fill="#9AA2B5"/><rect x="104" y="16" width="16" height="14" rx="3" fill="#D9DDE6"/></svg>`,
+   tab:`<svg viewBox="0 0 120 46">${[4,16,28,40].map((y,k)=>`<rect x="0" y="${y-3}" width="60" height="6" rx="2" fill="${k?"#C9CEDB":"#5D6578"}"/><rect x="80" y="${y-3}" width="40" height="6" rx="2" fill="${k?"#C9CEDB":"#5D6578"}"/>`).join("")}</svg>`};
+  const C=[["Un chiffre clé","Carte KPI + tendance",svg.kpi],["Une évolution dans le temps","Courbe",svg.line],["Comparer des catégories","Barres horizontales triées",svg.bar],["La part d’un tout (2 ou 3 parts)","Barre empilée, rarement un camembert",svg.part],["Le détail ligne par ligne","Tableau",svg.tab]];
+  return `${nt7(2,"n7-2","On commence par les décisions","Du besoin aux KPI, puis à la forme")}
+  <p class="stmt">Pas de décision, pas de KPI. Pas de KPI, pas de graphique.</p>
+  <p class="lbl">Exemple : les 3 décisions de Moussa, responsable logistique de SalleLibre</p>
+  <div class="d7kpi">${K.map(k=>`<div><b>${k[0]}</b>${k[1]}</div>`).join("")}<div><b>« Nombre total de comptes créés »</b><span class="no">Joli chiffre, mais aucune décision ne dépend de lui.</span> Il est barré.</div></div>
+  <p class="lbl">Puis on choisit la forme selon la question</p>
+  <div class="d7ch">${C.map(c=>`<div><b>${c[0]}</b><small>→ ${c[1]}</small>${c[2]}</div>`).join("")}</div>
+  <p class="note">Une couleur forte pour ce qu’on veut montrer, du gris pour le reste. Des chiffres tabulaires pour que les nombres s’alignent. Le KPI le plus important en haut à gauche.</p>
+  </div>`;
+}
+/* 3. Vues liées : démo interactive */
+const D7={Tous:{o:72,r:148,n:12,to:"+6",tr:"+18",tn:"−2",b:[45,88,64,92,58]},"Bâtiment A":{o:81,r:96,n:9,to:"+9",tr:"+14",tn:"−3",b:[52,95,70,97,66]},"Bâtiment B":{o:58,r:52,n:18,to:"−4",tr:"+4",tn:"+3",b:[33,74,52,83,41]}};
+const H7=["8 h","10 h","12 h","14 h","16 h"];
+function live7Block(){
+  return `${nt7(3,"n7-3","État · logique · vues","Les vues liées : essaie !")}
+  <p class="stmt">Un filtre global change toutes les vues en même temps.</p>
+  <p class="note" style="margin:0 0 12px">Clique sur un bâtiment (état <b>global</b>) : les 3 cartes et le graphique changent ensemble. Survole une barre (état <b>local</b>) : seule cette barre réagit. Regarde la boîte noire : c’est la « mémoire » du dashboard.</p>
+  <div class="d7db" id="d7db"><div class="d7top"><h4>SalleLibre · Administration</h4><div class="d7chips" role="group" aria-label="Filtre global : bâtiment">${Object.keys(D7).map((k,i)=>`<button type="button" data-f="${k}" aria-pressed="${i===0}">${k}</button>`).join("")}</div></div>
+  <div class="d7body"><div class="d7cards">
+   <div class="d7card"><small>Taux d’occupation</small><b id="d7o">72 %</b><span id="d7to"></span></div>
+   <div class="d7card"><small>Réservations aujourd’hui</small><b id="d7r">148</b><span id="d7tr"></span></div>
+   <div class="d7card"><small>Non-présentation</small><b id="d7n">12 %</b><span id="d7tn"></span></div></div>
+   <div class="d7bars"><small>Occupation par créneau (%)</small><div class="d7bw" id="d7bw">${H7.map((h,k)=>`<button type="button" class="d7bar" data-k="${k}" aria-label="${h}"><em></em><i></i></button>`).join("")}</div><div class="d7lx">${H7.map(h=>`<span>${h}</span>`).join("")}</div></div>
+   <div class="d7state" id="d7st" aria-live="polite"></div></div></div>
+  <p class="note">C’est la coordination dont parle le cours : <b>état</b> (le filtre), <b>logique</b> (recalculer les chiffres), <b>vues</b> (les cartes et le graphique). Si l’une des trois n’est pas coordonnée, le dashboard ment.</p>
+  </div>`;
+}
+function init7(){
+  document.querySelectorAll(".plan a").forEach(a=>a.onclick=e=>{e.preventDefault();const el=document.getElementById(a.getAttribute("href").slice(1));if(el)el.scrollIntoView({behavior:"smooth"})});
+  const db=document.getElementById("d7db"); if(!db)return;
+  let f="Tous", hov=null;
+  const tr=(id,v,good)=>{const el=document.getElementById(id),up=v.startsWith("+");el.textContent=(up?"▲ ":"▼ ")+v+(id==="d7tr"?"":" pts")+" vs semaine dernière";el.className=(up===good)?"d7up":"d7dn"};
+  const stx=()=>{document.getElementById("d7st").innerHTML=`<b>état global</b> · batiment = <i>"${f}"</i><br><b>état local</b> &nbsp;· survol = <i>${hov===null?"aucun":`"${H7[hov]} : ${D7[f].b[hov]} %"`}</i>`};
+  const draw=flash=>{const d=D7[f];
+   document.getElementById("d7o").textContent=d.o+" %";document.getElementById("d7r").textContent=d.r;document.getElementById("d7n").textContent=d.n+" %";
+   tr("d7to",d.to,true);tr("d7tr",d.tr,true);tr("d7tn",d.tn,false);
+   db.querySelectorAll(".d7bar").forEach((b,k)=>{b.querySelector("i").style.height=d.b[k]+"%";b.querySelector("em").textContent=d.b[k]+" %";b.setAttribute("aria-label",H7[k]+" : "+d.b[k]+" %")});
+   if(flash)db.querySelectorAll(".d7card").forEach(c=>{c.classList.add("d7flash");setTimeout(()=>c.classList.remove("d7flash"),350)});
+   stx()};
+  db.querySelectorAll(".d7chips button").forEach(b=>b.onclick=()=>{f=b.dataset.f;db.querySelectorAll(".d7chips button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw(true)});
+  db.querySelectorAll(".d7bar").forEach(b=>{const on=()=>{hov=+b.dataset.k;stx()},off=()=>{hov=null;stx()};b.onmouseenter=on;b.onfocus=on;b.onmouseleave=off;b.onblur=off});
+  draw(false);
+  document.querySelectorAll(".d7th button").forEach(b=>b.onclick=()=>{b.classList.add("on");b.setAttribute("aria-expanded","true")});
+}
+/* 4. Local ou global, et le théâtre */
+function lg7Block(){
+  const T=[["Choisir le bâtiment",1,"Garder : il change la décision « où ouvrir une salle ».",],["Choisir la couleur des graphiques",0,"Supprimer : aucune décision ne change. C’est de la décoration."],["Choisir la période (semaine / mois)",1,"Garder : Moussa compare cette semaine à la précédente."],["Filtrer par couleur des murs de la salle",0,"Supprimer : on peut, mais ça ne sert à rien. Théâtre."],["Trier le tableau des salles par occupation",1,"Garder, en état local : il ne touche que le tableau."]];
+  return `${nt7(4,"n7-4","Où placer chaque contrôle ?","État local, état global, et le théâtre")}
+  <p class="stmt">L’emplacement d’un contrôle dit jusqu’où il agit.</p>
+  <div class="d7lg"><div class="d7loc"><h4>État local · dans la carte</h4>Il ne change qu’une vue. Objectif : un retour visuel immédiat.<ul><li>Survoler une barre pour voir sa valeur</li><li>Trier le tableau d’une carte</li><li>Ouvrir le détail d’une ligne</li></ul></div>
+  <div class="d7glo"><h4>État global · dans la barre du haut</h4>Il change la donnée de tout le dashboard. Objectif : une histoire cohérente.<ul><li>Choisir le bâtiment ou la période</li><li>Changer d’année</li><li>Choisir un scénario (prévision)</li></ul></div></div>
+  <p class="lbl">À toi : garder ou supprimer ? Clique pour voir la réponse.</p>
+  <div class="d7th">${T.map(t=>`<button type="button" class="${t[1]?"k":"x"}" aria-expanded="false"><span class="t">${t[1]?"✓":"✕"}</span><b>${t[0]}</b><span class="v">${t[2]}</span></button>`).join("")}</div>
+  <div class="tip"><b>Exploration guidée :</b> pour un public de direction, au lieu de 50 filtres, 3 paramètres directeurs et un ordre de lecture : performance passée → prévision → décision. C’est un user flow (séance 6), appliqué à un dashboard.</div>
+  </div>`;
+}
+/* 5. Les états d’une carte */
+function st7Block(){
+  return `${nt7(5,"n7-5","La performance se voit aussi","Les 4 états d’une carte")}
+  <p class="stmt">3 secondes sans retour, et le dashboard est mort.</p>
+  <div class="d7st">
+   <div><small>Normal</small><span class="big">72 %</span><p class="d7up">▲ +6 pts vs semaine dernière</p></div>
+   <div aria-label="Chargement"><small>Chargement</small><div class="d7sk" style="width:70%;height:26px"></div><div class="d7sk" style="width:50%"></div><p style="color:var(--muted)">Un squelette, pas une page blanche.</p></div>
+   <div><small>Vide</small><p>Aucune réservation pour le Bâtiment C cette semaine.</p><span class="btn7">Voir tous les bâtiments</span></div>
+   <div><small>Erreur</small><p>Données indisponibles depuis 10:42. Les chiffres affichés datent d’hier.</p><span class="btn7">Réessayer</span></div></div>
+  <p class="note">Heuristique n° 1 : la visibilité de l’état du système. Un état vide ou une erreur doit dire ce qui se passe et quoi faire ensuite (séance 3). Dans Figma, ce sont simplement des variantes du composant « Carte KPI ».</p>
+  </div>`;
+}
+/* 6. La recette Figma */
+function fig7Block(){
+  return `${nt7(6,"n7-6","Sans écrire de code","Dans Figma : variables, actions, composants")}
+  <p class="stmt">État = variable. Logique = action. Vue = composant.</p>
+  <div class="d7fl" aria-label="Schéma : la puce déclenche Set variable, qui modifie la variable filtre, liée aux composants"><span>Puce « Bâtiment A »<small>On click</small></span><i>→</i><span>Set variable<small>filtre = « Bâtiment A »</small></span><i>→</i><span class="v7">Variable <b>filtre</b><small>l’état global</small></span><i>→</i><span>Toutes les instances liées<small>changent de variante</small></span></div>
+  <ol class="d7rc">
+   <li><b>L’état.</b> Panneau <kbd>Local variables</kbd> (cliquer dans le vide du canevas, puis dans le panneau de droite) → nouvelle collection « Dashboard » → variable de type <b>String</b> nommée <b>filtre</b>, valeur « Tous ».</li>
+   <li><b>Les vues.</b> Le composant « Graphique barres » a une propriété de variante <b>Filtre</b> = Tous / Bâtiment A / Bâtiment B, avec les mêmes noms que les valeurs de la variable. Sur chaque instance, clique sur l’icône variable à côté de la propriété et choisis <b>filtre</b>. Fais pareil pour les cartes KPI.</li>
+   <li><b>La logique.</b> Onglet <kbd>Prototype</kbd>, sélectionne une puce → <kbd>On click</kbd> → <kbd>Set variable</kbd> → filtre = « Bâtiment A ». Pour la puce active, utilise une variante Sélectionnée, ou une action <kbd>Conditional</kbd> : si filtre = « Bâtiment A ».</li>
+   <li><b>L’état local.</b> Dans le composant Barre, une variante Survol avec l’infobulle, puis <kbd>While hovering</kbd> → <kbd>Change to</kbd> Survol. C’est un composant interactif : il marche dans toutes ses instances.</li>
+   <li><b>Le chargement.</b> Sur la carte en état Chargement : <kbd>After delay</kbd> 800 ms → <kbd>Change to</kbd> Normal, en Smart animate. Lance la présentation <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Entrée</kbd> et vérifie que tout est coordonné.</li>
+  </ol>
+  <div class="tip"><b>Plan B si la liaison variable ↔ variante ne marche pas :</b> duplique la frame du dashboard une fois par valeur du filtre (« Dashboard · Tous », « Dashboard · A »…) et relie chaque puce à sa frame avec <b>Navigate to</b>. C’est plus long à maintenir, mais le résultat est le même pour le test. Pour les graphiques, tu peux aussi chercher « chart » dans les plugins de Figma Community, à condition de citer la source et d’appliquer ta charte.</div>
+  </div>`;
+}
+function cours7(s){
+  const plan=[["n7-1","La voiture","Décider, pas tout montrer"],["n7-2","Décisions et KPI","Puis la bonne forme"],["n7-3","Vues liées","Démo interactive"],["n7-4","Local ou global","Et le théâtre"],["n7-5","Les états","Chargement, vide, erreur"],["n7-6","Dans Figma","Variables, actions, composants"]];
+  return `<div class="cards c4">${s.cours.map(c=>`<article class="cc"><h3>${c[0]}</h3><p>${c[1]}</p></article>`).join("")}</div>
+  <nav class="plan" aria-label="Plan du cours" style="margin-top:22px">${plan.map((p,k)=>`<a href="#${p[0]}"><b>${k+1}</b><span>${p[1]}</span><small>${p[2]}</small></a>`).join("")}</nav>
+  ${an7Block()}${kpi7Block()}${live7Block()}${lg7Block()}${st7Block()}${fig7Block()}
+  <div class="defi" style="margin-top:28px"><b>✏️ À toi · 5 min</b>Sur une feuille, écris qui pilote ton app et les 3 décisions qu’il prend. Puis dessine en blocs où irait chaque chiffre sur l’écran. Tu reprendras ce croquis dans l’atelier A.</div>`;
 }
 
 /* ===== État ===== */
