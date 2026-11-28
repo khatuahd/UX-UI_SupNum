@@ -791,6 +791,90 @@ details.memo summary::-webkit-details-marker{display:none}
 .d7rc kbd{font-family:inherit;font-size:13px;font-weight:700;background:var(--soft);border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px}
 @media (max-width:900px){.d7st{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.d7an{grid-template-columns:1fr}.d7an>div:nth-child(odd){border-right:0}.d7an>div:nth-child(2){display:none}.d7an>div:nth-child(even){background:var(--tint)}.d7cards{grid-template-columns:1fr}.d7lg{grid-template-columns:1fr}.d7st{grid-template-columns:1fr}.d7bw{gap:6px}}
+.d7two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;margin:4px 0 14px}
+.d7fig{margin:0;min-width:0;display:flex;flex-direction:column;gap:10px}
+.d7fig figcaption{font-size:14px;color:var(--muted);font-weight:600;line-height:1.4}
+.d7fig figcaption b{display:block;color:var(--ink);font-size:16px;font-weight:800}
+.d7xl{border:1px solid #C9CEDB;border-radius:10px;overflow:hidden;background:#fff}
+.d7xlbar{display:flex;justify-content:space-between;align-items:center;background:#1D6F42;color:#fff;padding:6px 10px;font-size:12px}
+.d7xlbar span{font-style:italic;opacity:.8}
+.d7xlw{overflow-x:auto}
+.d7xl table{border-collapse:collapse;font-size:11px;font-variant-numeric:tabular-nums;width:100%;min-width:520px}
+.d7xl th{background:#F1F3F6;color:#5D6578;font-weight:600;border:1px solid #DADDE3;padding:2px 4px;text-align:center}
+.d7xl td{border:1px solid #E3E6EF;padding:2px 5px;text-align:right;color:#12151F;white-space:nowrap}
+.d7xl td.h{font-weight:700;text-align:left;background:#FAFBFC;white-space:normal;line-height:1.15}
+.d7xl.show td.bad{outline:2px solid #eb6834;outline-offset:-2px;background:#FFF0E6;font-weight:800}
+.d7car{display:block;width:100%;height:auto;border-radius:18px}
+.d7glow{animation:d7gl 1.6s ease-in-out infinite}
+@keyframes d7gl{50%{opacity:.45}}
+.d7rev{font:inherit;font-size:13px;font-weight:800;margin-left:8px;border:0;border-radius:999px;padding:5px 12px;background:var(--c);color:#fff;cursor:pointer}
+.d7rev:disabled{opacity:.5;cursor:default}
+.d7svg{display:block;width:100%;height:auto;overflow:visible}
+.d7svg [data-tip]{cursor:pointer;outline:none}
+.d7svg [data-tip]:focus-visible{stroke:var(--ink);stroke-width:2}
+#d7tip{position:fixed;z-index:99;pointer-events:none;opacity:0;transition:opacity .12s;background:#12151F;color:#fff;font-size:12px;font-weight:700;border-radius:8px;padding:5px 9px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.d7pick{display:flex;flex-wrap:wrap;gap:6px;max-width:980px;margin-bottom:16px}
+.d7pick button{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;min-height:32px}
+.d7pick button:hover{border-color:var(--c)}
+.d7pick button[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
+.d7cat{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.d7vz{border:1px solid var(--line);border-radius:18px;background:#fff;padding:14px 16px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:90px;transition:box-shadow .3s,border-color .3s}
+.d7vz.d7hl{border-color:var(--c);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 22%,transparent)}
+.d7vz header small{display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--deep)}
+.d7vz h4{margin:2px 0 0;font-size:18px;font-weight:800;line-height:1.2}
+.d7q{margin:4px 0 0;font-size:14px;color:var(--muted);font-weight:600;font-style:italic}
+.d7v{min-height:60px}
+.d7vz dl{margin:auto 0 0;display:grid;gap:2px;font-size:13px;line-height:1.4;border-top:1px dashed var(--line);padding-top:10px}
+.d7vz dt{font-weight:800;color:#12A150}
+.d7vz dt.x{color:#B42318;margin-top:4px}
+.d7vz dt.c{color:var(--ink);margin-top:4px}
+.d7vz dd{margin:0}
+.d7vz code,.d7dev code,.d7fk code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:var(--soft);border-radius:5px;padding:1px 5px}
+.d7leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:12px;font-weight:600;color:var(--ink)}
+.d7leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.d7tv{margin-top:8px;font-size:12px}
+.d7tv summary{cursor:pointer;color:var(--muted);font-weight:700}
+.d7tv table{border-collapse:collapse;margin-top:6px;font-variant-numeric:tabular-nums;width:100%}
+.d7tv th,.d7tv td{border-bottom:1px solid var(--line);padding:3px 6px;text-align:left}
+.d7tv td:not(:first-child){text-align:right}
+.d7stat small{display:block;color:var(--muted);font-weight:700;font-size:13px}
+.d7stat b{display:block;font-size:44px;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:4px 0 2px}
+.d7stat span{display:block;font-size:13px;font-weight:700;margin-bottom:8px}
+.d7stat .d7svg{max-width:220px}
+.d7ramp{display:flex;align-items:center;gap:2px;margin-top:8px;font-size:11px;color:var(--muted);font-weight:700}
+.d7ramp i{width:28px;height:10px;border-radius:2px}
+.d7ramp span{margin:0 6px}
+.d7met{margin-bottom:14px}
+.d7met>div:first-child{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:6px}
+.d7met>div:first-child span{color:var(--muted);font-weight:700}
+.d7met b{font-variant-numeric:tabular-nums}
+.d7met .tr{height:12px;border-radius:6px;background:#cde2fb;overflow:hidden;cursor:pointer}
+.d7met .tr i{display:block;height:100%;background:#2a78d6;border-radius:6px}
+.d7tbw{overflow-x:auto;max-width:980px}
+.d7tb{border-collapse:collapse;width:100%;font-size:13px}
+.d7tb th{text-align:left;font-size:12px;color:var(--muted);font-weight:800;border-bottom:2px solid var(--line);padding:6px 8px}
+.d7tb td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.d7tb .n{text-align:right;font-variant-numeric:tabular-nums}
+.d7tb .warn{color:#B42318;font-weight:800}
+.d7fk th{width:130px;color:var(--ink);border-bottom:1px solid var(--line);vertical-align:top}
+.d7bad{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:980px}
+.d7bad>div{border-radius:16px;padding:12px 14px;border:2px solid}
+.d7bad .b{border-color:#F4C7C3;background:#FFF8F7}
+.d7bad .g{border-color:#B9E6CB;background:#F6FCF8}
+.d7bad .tag{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px;margin-bottom:8px;color:#fff}
+.d7bad .b .tag{background:#B42318}.d7bad .g .tag{background:#12A150}
+.d7bad p{margin:8px 0 0;font-size:14px;line-height:1.45;font-weight:600}
+.d7bad .d7v>.d7svg+.d7svg{margin-top:8px}
+.d7code{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:1100px}
+.d7code.one{grid-template-columns:1fr}
+.d7code>div>b{display:block;font-size:14px;margin-bottom:6px}
+.d7code pre{margin:0;background:var(--ink);color:#E3E6EF;border-radius:12px;padding:12px 14px;overflow-x:auto;font-size:12.5px;line-height:1.55}
+.d7code code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.d7dev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:1100px;margin-top:22px}
+.d7dev>div{background:var(--soft);border-radius:16px;padding:12px 16px}
+.d7dev ul{margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.5}
+@media (max-width:900px){.d7two,.d7bad,.d7code,.d7dev{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.d7glow{animation:none}}
 </style>
 </head>
 <body>
@@ -877,22 +961,23 @@ const S = [
   ["Le théâtre de l’interactivité","Ajouter des filtres « parce qu’on peut » crée du bruit (loi de Hick, heuristique du design minimaliste). Règle d’or : <b>une interaction doit changer une décision</b>, sinon on la supprime."]],
  cx:s=>cours7(s), init:()=>init7(),
  blocks:[
-  {k:"w",t:"Échauffement",m:10},
-  {k:"c",t:"Cours",m:30,sub:"25 minutes de théorie avec le dashboard d’administration de SalleLibre, l’app inventée de la séance 6, puis 5 minutes de croquis papier. Pendant le cours, pense à <b>ton</b> app : qui la pilote, et que doit-il décider chaque matin ?"},
-  {k:"a",t:"Atelier A · Décisions et structure",h:"Atelier A : des décisions au wireframe",m:50,from:0,to:5,sub:"Tu conçois le dashboard d’administration de <b>ton app</b> (projet fil rouge). On commence par les décisions, jamais par les graphiques. FigJam pour réfléchir, Figma pour le wireframe. Coche chaque étape quand elle est terminée."},
+  {k:"w",t:"Échauffement",m:10,x:()=>img7()},
+  {k:"c",t:"Cours",m:40,sub:"35 minutes de théorie avec le dashboard d’administration de SalleLibre, l’app inventée de la séance 6, puis 5 minutes de croquis papier. Pendant le cours, pense à <b>ton</b> app : qui la pilote, et que doit-il décider chaque matin ?"},
+  {k:"a",t:"Atelier A · Décisions et structure",h:"Atelier A : des décisions au wireframe",m:45,from:0,to:5,sub:"Tu conçois le dashboard d’administration de <b>ton app</b> (projet fil rouge). On commence par les décisions, jamais par les graphiques. FigJam pour réfléchir, Figma pour le wireframe. Coche chaque étape quand elle est terminée."},
   {k:"p",t:"Pause",m:10},
-  {k:"b",t:"Atelier B · Dashboard interactif",h:"Atelier B : le dashboard interactif",m:60,from:5,to:10,sub:"Tu passes en haute fidélité avec ta charte, puis tu rends le dashboard vivant : un filtre global qui change toutes les vues, un survol local et les états de chargement et de vide. Garde sous les yeux la partie 6 du cours. Coche chaque étape quand elle est terminée."},
-  {k:"r",t:"Restitution",m:20,sub:"10 minutes en binôme : <b>test des 5 secondes</b>. Montre ton dashboard 5 secondes, cache-le, et demande « Qu’est-ce qui va bien ? Qu’est-ce qui va mal ? ». Puis le <b>contrôle du théâtre</b> : ton binôme désigne un filtre à supprimer, tu dois défendre la décision qu’il change. 10 minutes tous ensemble : 2 ou 3 dashboards projetés."}],
+  {k:"b",t:"Atelier B · Dashboard interactif",h:"Atelier B : le dashboard interactif",m:60,from:5,to:11,sub:"Tu passes en haute fidélité avec ta charte, puis tu rends le dashboard vivant : un filtre global qui change toutes les vues, un survol local et les états de chargement et de vide. Garde sous les yeux le catalogue (partie 3) et la recette Figma (partie 8). Coche chaque étape quand elle est terminée."},
+  {k:"r",t:"Restitution",m:15,sub:"10 minutes en binôme : <b>test des 5 secondes</b>. Montre ton dashboard 5 secondes, cache-le, et demande « Qu’est-ce qui va bien ? Qu’est-ce qui va mal ? ». Puis le <b>contrôle du théâtre</b> : ton binôme désigne un filtre à supprimer, tu dois défendre la décision qu’il change. 10 minutes tous ensemble : 2 ou 3 dashboards projetés."}],
  tp:["Dans FigJam, crée un tableau « Dashboard ». Écris le persona qui <b>pilote</b> ton app (pas celui qui l’utilise) : son rôle, et la question qu’il se pose chaque matin. Exemple SalleLibre : « Moussa, responsable logistique : faut-il ouvrir plus de salles cette semaine ? »",
   "Écris les 3 décisions qu’il doit prendre. Sous chacune, un post-it KPI en une phrase : « Si [ce chiffre] [monte / baisse], alors je [fais quoi] ». Un KPI sans « alors je… » est barré.",
-  "Pour chaque KPI, choisis la forme avec le tableau de la partie 2 du cours (carte chiffre, courbe, barres, tableau). Fais un croquis papier de 5 minutes : où va chaque bloc ? Photographie-le et colle-le dans FigJam.",
+  "Pour chaque KPI, choisis la forme avec le catalogue de la partie 3 du cours : pose la question, et prends la forme qui y répond. Fais un croquis papier de 5 minutes : où va chaque bloc ? Photographie-le et colle-le dans FigJam.",
   "Dans Figma, crée une page « S7 » et une frame 1440×1024 nommée « Dashboard ». Ajoute une grille de 12 colonnes (marges 32 px, gouttières 24 px) : sélectionne la frame, puis « + » à côté de Layout grid.",
   "Dessine le wireframe en gris : barre latérale (240 px), barre de filtres globaux en haut, une rangée de 3 ou 4 cartes KPI, 2 graphiques, un tableau. Le KPI le plus important va en haut à gauche, là où l’œil commence (lecture en F).",
   "Crée une collection de variables « Dataviz » (panneau Local variables) avec les couleurs de ta charte : 1 couleur pour la série à mettre en avant, 1 gris pour le reste, vert et rouge pour les tendances. Pas plus de 3 couleurs plus le gris. Vérifie le contraste (4,5:1 pour les textes).",
   "Crée le composant « Carte KPI » en Auto Layout : libellé 14 px, chiffre 32 px en chiffres tabulaires (réglages du texte, Details, Numbers : Tabular), tendance en dessous. Ajoute les variantes Tendance = Hausse / Baisse / Stable et État = Normal / Chargement / Vide.",
   "Crée le composant « Graphique barres » : des rectangles dans un Auto Layout horizontal, aligné en bas. Fais une variante par valeur de ton filtre global (Tous, A, B…). Crée une variable texte <b>filtre</b> = « Tous » et lie-la à la propriété de variante de chaque instance (icône variable à côté de la propriété).",
   "Dessine les puces de filtre dans la barre du haut. Onglet Prototype : sur chaque puce, On click → Set variable → filtre = sa valeur. Lance la présentation : toutes les vues liées doivent changer ensemble. Ajoute un survol local sur une barre : variante Survol avec une infobulle, interaction While hovering → Change to.",
-  "Contrôle du théâtre : pour chaque filtre et chaque graphique, écris en commentaire Figma la décision qu’il change, et supprime ceux qui n’en changent aucune. Place enfin une carte en état Chargement et une en état Vide, avec un message qui dit quoi faire."],
+  "Contrôle du théâtre : pour chaque filtre et chaque graphique, écris en commentaire Figma la décision qu’il change, et supprime ceux qui n’en changent aucune. Place enfin une carte en état Chargement et une en état Vide, avec un message qui dit quoi faire.",
+  "<b>Bonus développeur :</b> remplis la fiche KPI (partie 9) de chaque carte, puis code ton graphique principal avec Chart.js ou ECharts en reprenant les couleurs de tes variables Figma, avec son tableau « Voir les données » à côté."],
  liv:"le tableau FigJam « Dashboard » (persona pilote, 3 décisions, KPI) et la page « S7 » avec ton dashboard interactif (filtre global, survol local, états chargement et vide).",
  ret:"Un dashboard répond à des décisions, pas à la curiosité. Chaque chiffre, chaque graphique et chaque filtre doit pouvoir changer une action. L’état, la logique et les vues doivent être coordonnés : dans Figma, ce sont les variables, les actions et les composants.",
  pi:"Commencer par les graphiques, ou ajouter des filtres « parce qu’on peut » : c’est du théâtre. L’utilisateur se noie et ne sait plus ce qui compte.",
@@ -1022,7 +1107,42 @@ function cours6(s){
 
 /* ===== Séance 7 : dashboard, avec le back-office de l’app inventée « SalleLibre » ===== */
 const nt7=(n,id,kick,title)=>nt6(n,id,kick,title);
-/* 1. L’analogie de la voiture */
+/* Couleurs des graphiques : palette catégorielle validée (daltonisme), gris de mise en retrait, rampe séquentielle bleue */
+const V7={b:"#2a78d6",o:"#eb6834",a:"#1baf7a",g:"#C9CEDB",grid:"#E3E6EF",tx:"#5D6578",ink:"#12151F",seq:["#cde2fb","#9ec5f4","#6da7ec","#3987e5","#256abf","#184f95"]};
+const tip7=t=>` data-tip="${t}" tabindex="0"`;
+const vb7=(w,h,c,label)=>`<svg class="d7svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}">${c}</svg>`;
+const topR=(x,y,w,h,r=4)=>{r=Math.max(0,Math.min(r,h,w/2));return `M${x},${y+h}V${y+r}Q${x},${y} ${x+r},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+h}Z`};
+const rightR=(x,y,w,h,r=4)=>{r=Math.max(0,Math.min(r,w,h/2));return `M${x},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+h-r}Q${x+w},${y+h} ${x+w-r},${y+h}H${x}Z`};
+const leftR=(x,y,w,h,r=4)=>{r=Math.max(0,Math.min(r,w,h/2));return `M${x+w},${y}H${x+r}Q${x},${y} ${x},${y+r}V${y+h-r}Q${x},${y+h} ${x+r},${y+h}H${x+w}Z`};
+const tbl7=(head,rows)=>`<details class="d7tv"><summary>Voir les données (tableau)</summary><table><thead><tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></details>`;
+const leg7=a=>`<div class="d7leg">${a.map(x=>`<span><i style="background:${x[1]}"></i>${x[0]}</span>`).join("")}</div>`;
+
+/* ----- Les deux images de l’échauffement ----- */
+function sheet7(){
+  const H=["Heure","Vitesse km/h","Régime tr/min","Carburant %","Temp. moteur °C","Huile bar","Pneu AV G","Pneu AV D","Batterie V"];
+  const R=[["14:00",82,2310,11,91,3.1,2.3,2.3,14.1],["14:01",85,2380,11,92,3.2,2.3,2.3,14.1],["14:02",88,2450,10,92,3.2,2.3,2.2,14.0],["14:03",91,2520,10,93,3.3,2.3,2.2,14.1],["14:04",87,2400,9,93,3.2,2.3,2.2,14.0],["14:05",84,2350,9,92,3.1,2.3,2.2,14.1],["14:06",86,2390,8,92,3.2,2.3,2.2,14.0],["14:07",90,2480,8,93,3.3,2.3,2.2,14.1],["14:08",92,2550,7,94,3.3,2.3,2.2,14.0],["14:09",89,2460,7,93,3.2,2.3,2.2,14.1],["14:10",86,2400,6,93,3.2,2.3,2.2,14.0],["14:11",87,2410,6,93,3.2,2.3,2.2,14.1]];
+  return `<div class="d7xl" id="d7xl"><div class="d7xlbar"><b>📄 trajet_voiture.xlsx</b><span>fx</span></div><div class="d7xlw"><table><thead><tr><th></th>${H.map((_,k)=>`<th>${"ABCDEFGHI"[k]}</th>`).join("")}</tr></thead><tbody><tr><th>1</th>${H.map(h=>`<td class="h">${h}</td>`).join("")}</tr>${R.map((r,i)=>`<tr><th>${i+2}</th>${r.map((c,k)=>`<td class="${k===3&&i===R.length-1?"bad":""}">${(k>=5?c.toFixed(1):String(c)).replace(".",",")}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`;
+}
+function car7(){
+  const pol=(cx,cy,r,a)=>[cx+r*Math.cos(a*Math.PI/180),cy+r*Math.sin(a*Math.PI/180)];
+  const g=(cx,cy,r,v,max,n,lab,unit,big)=>{const [x1,y1]=pol(cx,cy,r,135),[x2,y2]=pol(cx,cy,r,45);let s=`<circle cx="${cx}" cy="${cy}" r="${r+10}" fill="#1B2030" stroke="#2C3347" stroke-width="2"/><path d="M${x1},${y1}A${r},${r} 0 1 1 ${x2},${y2}" fill="none" stroke="#3A4258" stroke-width="3"/>`;
+   for(let k=0;k<=n;k++){const a=135+270*k/n,[ax,ay]=pol(cx,cy,r,a),[bx,by]=pol(cx,cy,r-9,a),[lx,ly]=pol(cx,cy,r-21,a);s+=`<line x1="${ax}" y1="${ay}" x2="${bx}" y2="${by}" stroke="#C9CEDB" stroke-width="2"/><text x="${lx}" y="${ly+3}" font-size="9" fill="#9AA2B5" text-anchor="middle">${Math.round(max*k/n)}</text>`}
+   const a=135+270*v/max,[nx,ny]=pol(cx,cy,r-12,a);s+=`<line x1="${cx}" y1="${cy}" x2="${nx}" y2="${ny}" stroke="#eb6834" stroke-width="3" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="6" fill="#eb6834"/><text x="${cx}" y="${cy+34}" font-size="${big?22:16}" font-weight="800" fill="#fff" text-anchor="middle">${lab}</text><text x="${cx}" y="${cy+47}" font-size="9" fill="#9AA2B5" text-anchor="middle">${unit}</text>`;return s};
+  const fx=200,fy=168,fr=30,[ex,ey]=pol(fx,fy,fr,180),[fx2,fy2]=pol(fx,fy,fr,360),na=180+180*.06,[fnx,fny]=pol(fx,fy,fr-6,na);
+  const fuel=`<path d="M${ex},${ey}A${fr},${fr} 0 0 1 ${fx2},${fy2}" fill="none" stroke="#3A4258" stroke-width="4"/><path d="M${ex},${ey}A${fr},${fr} 0 0 1 ${pol(fx,fy,fr,198)[0]},${pol(fx,fy,fr,198)[1]}" fill="none" stroke="#fab219" stroke-width="4"/><text x="${ex-2}" y="${ey+12}" font-size="9" fill="#9AA2B5" text-anchor="middle">E</text><text x="${fx2+2}" y="${fy2+12}" font-size="9" fill="#9AA2B5" text-anchor="middle">F</text><line x1="${fx}" y1="${fy}" x2="${fnx}" y2="${fny}" stroke="#eb6834" stroke-width="2.5" stroke-linecap="round"/><circle cx="${fx}" cy="${fy}" r="4" fill="#eb6834"/>`;
+  const pump=`<g transform="translate(186,92)"><circle cx="14" cy="14" r="20" fill="#fab219" opacity=".18" class="d7glow"/><rect x="5" y="4" width="13" height="20" rx="2" fill="#fab219"/><rect x="8" y="7" width="7" height="6" rx="1" fill="#1B2030"/><path d="M18,9h3l3,3v10a2,2 0 0 1 -4,0v-5h-2" fill="none" stroke="#fab219" stroke-width="2"/></g>`;
+  const dim=`<g opacity=".28" fill="#C9CEDB"><rect x="150" y="40" width="16" height="10" rx="2"/><rect x="153" y="37" width="3" height="3"/><rect x="160" y="37" width="3" height="3"/><path d="M232,48c4-8 12-8 16 0z"/><circle cx="240" cy="40" r="3"/></g>`;
+  return `<svg class="d7car" viewBox="0 0 400 230" role="img" aria-label="Tableau de bord de voiture : compteur à 87 km/h, compte-tours à 2,4, jauge de carburant presque vide avec le voyant orange allumé"><rect width="400" height="230" rx="18" fill="#12151F"/>${g(100,112,70,87,180,9,"87","km/h",1)}${g(300,112,70,2.4,7,7,"2,4","tr/min × 1000")}${dim}${pump}${fuel}<text x="200" y="214" font-size="10" fill="#fab219" text-anchor="middle" font-weight="700">Réserve : 32 km</text></svg>`;
+}
+function img7(){
+  return `<div class="d7two">
+   <figure class="d7fig"><figcaption><b>Image 1 · Le tableur</b>Toutes les données du trajet. Aucune réponse.</figcaption>${sheet7()}</figure>
+   <figure class="d7fig"><figcaption><b>Image 2 · Le tableau de bord</b>Les mêmes données. Une seule information compte, et elle s’allume.</figcaption>${car7()}</figure></div>
+  <div class="defi" style="max-width:none"><b>⏱ Chrono : 3 secondes par image</b>Tu conduis à 87 km/h. Sur quelle image vois-tu tout de suite que tu dois t’arrêter à la prochaine station ? <button type="button" class="d7rev" id="d7rev">Montrer la réponse</button></div>
+  <p class="note" id="d7ans" hidden>Dans le tableur, l’information est là (cellule D13 : 6 %), mais il faut la chercher parmi 108 nombres. Le tableau de bord ne montre que ce qui déclenche une action, et l’allume en orange. C’est tout le sujet de la séance.</p>`;
+}
+
+/* ----- 1. L’analogie ----- */
 function an7Block(){
   const A=[["Conçu pour décider en temps réel","Conçu pour piloter en continu"],["Montre seulement ce qui compte maintenant","Montre seulement ce qui déclenche une action"],["Cache la mécanique","Cache les calculs, les bases de données, les modèles"],["Réagit au contexte (alerte, vitesse…)","Réagit à l’utilisateur : filtres, sélections, état"]];
   return `${nt7(1,"n7-1","Une analogie","Le tableau de bord de la voiture")}
@@ -1031,29 +1151,129 @@ function an7Block(){
   <p class="note">La vision naïve : « des KPI et des graphiques rangés sur une page ». La réalité : un environnement où les vues, l’état et les interactions sont coordonnés pour réduire la charge mentale. C’est exactement le travail de l’UX.</p>
   </div>`;
 }
-/* 2. Des décisions aux KPI, puis à la forme */
+/* ----- 2. Des décisions aux KPI ----- */
 function kpi7Block(){
   const K=[["Faut-il ouvrir plus de salles ?","Taux d’occupation : si > 85 %, alors j’ouvre une salle de plus."],["Où sont les réservations perdues ?","Taux de non-présentation : si > 15 %, alors j’active le rappel 10 min avant."],["Quand renforcer le ménage ?","Réservations par créneau : le pic dit à quelle heure envoyer l’équipe."]];
-  const svg={kpi:`<svg viewBox="0 0 120 46"><text x="0" y="30" font-size="28" font-weight="800" fill="currentColor">72 %</text><text x="0" y="44" font-size="10" fill="#12A150" font-weight="700">▲ +6 pts</text></svg>`,
-   line:`<svg viewBox="0 0 120 46"><polyline points="2,38 22,30 42,33 62,20 82,24 102,10 118,12" fill="none" stroke="var(--c)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-   bar:`<svg viewBox="0 0 120 46"><rect x="0" y="2" width="110" height="8" rx="3" fill="var(--c)"/><rect x="0" y="14" width="80" height="8" rx="3" fill="#C9CEDB"/><rect x="0" y="26" width="58" height="8" rx="3" fill="#C9CEDB"/><rect x="0" y="38" width="34" height="8" rx="3" fill="#C9CEDB"/></svg>`,
-   part:`<svg viewBox="0 0 120 46"><rect x="0" y="16" width="70" height="14" rx="3" fill="var(--c)"/><rect x="72" y="16" width="30" height="14" rx="3" fill="#9AA2B5"/><rect x="104" y="16" width="16" height="14" rx="3" fill="#D9DDE6"/></svg>`,
-   tab:`<svg viewBox="0 0 120 46">${[4,16,28,40].map((y,k)=>`<rect x="0" y="${y-3}" width="60" height="6" rx="2" fill="${k?"#C9CEDB":"#5D6578"}"/><rect x="80" y="${y-3}" width="40" height="6" rx="2" fill="${k?"#C9CEDB":"#5D6578"}"/>`).join("")}</svg>`};
-  const C=[["Un chiffre clé","Carte KPI + tendance",svg.kpi],["Une évolution dans le temps","Courbe",svg.line],["Comparer des catégories","Barres horizontales triées",svg.bar],["La part d’un tout (2 ou 3 parts)","Barre empilée, rarement un camembert",svg.part],["Le détail ligne par ligne","Tableau",svg.tab]];
-  return `${nt7(2,"n7-2","On commence par les décisions","Du besoin aux KPI, puis à la forme")}
+  return `${nt7(2,"n7-2","On commence par les décisions","Du besoin aux KPI")}
   <p class="stmt">Pas de décision, pas de KPI. Pas de KPI, pas de graphique.</p>
   <p class="lbl">Exemple : les 3 décisions de Moussa, responsable logistique de SalleLibre</p>
   <div class="d7kpi">${K.map(k=>`<div><b>${k[0]}</b>${k[1]}</div>`).join("")}<div><b>« Nombre total de comptes créés »</b><span class="no">Joli chiffre, mais aucune décision ne dépend de lui.</span> Il est barré.</div></div>
-  <p class="lbl">Puis on choisit la forme selon la question</p>
-  <div class="d7ch">${C.map(c=>`<div><b>${c[0]}</b><small>→ ${c[1]}</small>${c[2]}</div>`).join("")}</div>
-  <p class="note">Une couleur forte pour ce qu’on veut montrer, du gris pour le reste. Des chiffres tabulaires pour que les nombres s’alignent. Le KPI le plus important en haut à gauche.</p>
+  <p class="note">Un KPI s’écrit toujours en une phrase : « Si [ce chiffre] [monte / baisse], alors je [fais quoi] ». S’il n’y a pas de « alors je… », ce n’est pas un KPI, c’est de la décoration.</p>
   </div>`;
 }
-/* 3. Vues liées : démo interactive */
+
+/* ----- 3. Le catalogue : quelle visualisation pour quelle question ? ----- */
+function statV7(){
+  const v=[58,61,60,63,62,66,64,67,66,69,66,72],W=140,H=36,x=i=>2+i*(W-8)/(v.length-1),y=t=>H-4-(t-50)/(80-50)*(H-8);
+  return `<div class="d7stat"><small>Taux d’occupation · cette semaine</small><b>72 %</b><span class="d7up">▲ +6 pts vs semaine dernière</span>${vb7(W,H,`<polyline points="${v.map((t,i)=>x(i)+","+y(t)).join(" ")}" fill="none" stroke="${V7.b}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${x(11)}" cy="${y(72)}" r="4" fill="${V7.b}" stroke="#fff" stroke-width="2"${tip7("Semaine 12 : 72 %")}/>`,"Courbe des 12 dernières semaines, de 58 à 72 %")}</div>`+tbl7(["Semaine","Occupation"],v.map((t,i)=>["S"+(i+1),t+" %"]));
+}
+function hbar7(d,{hl=-1,max=100,unit=" %",lab="all",label=""}={}){
+  const rh=26,H=d.length*rh+4;let s="";
+  d.forEach(([l,v],i)=>{const y=i*rh+4,w=Math.max(2,v/max*176),on=hl<0||hl===i;s+=`<text x="0" y="${y+13}" font-size="11" fill="${on?V7.ink:V7.tx}" font-weight="${on?700:600}">${l}</text><path d="${rightR(98,y+3,w,14)}" fill="${on?V7.b:V7.g}"${tip7(l+" : "+v+unit)}/>${lab==="all"||hl===i?`<text x="${104+w}" y="${y+14}" font-size="11" font-weight="700" fill="${V7.ink}">${v}${unit}</text>`:""}`});
+  return vb7(320,H,s,label)+tbl7(["Salle","Valeur"],d.map(r=>[r[0],r[1]+unit]));
+}
+function line7(series,labels,{max=100,min=0,unit="",label="",step=2,h=170}={}){
+  const W=320,H=h,L=34,R=W-52,T=10,B=H-22,x=i=>L+i*(R-L)/(labels.length-1),y=v=>B-(v-min)/(max-min)*(B-T);let s="";
+  for(let k=0;k<=4;k++){const v=min+(max-min)*k/4,yy=y(v);s+=`<line x1="${L}" x2="${R}" y1="${yy}" y2="${yy}" stroke="${V7.grid}"/><text x="${L-5}" y="${yy+3}" font-size="10" text-anchor="end" fill="${V7.tx}">${Math.round(v)}</text>`}
+  labels.forEach((l,i)=>{if(i%step===0||i===labels.length-1)s+=`<text x="${x(i)}" y="${H-6}" font-size="10" text-anchor="middle" fill="${V7.tx}">${l}</text>`});
+  series.forEach(se=>{const last=se.v.length-1;s+=`<polyline points="${se.v.map((v,i)=>x(i)+","+y(v)).join(" ")}" fill="none" stroke="${se.c}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${x(last)}" cy="${y(se.v[last])}" r="4" fill="${se.c}" stroke="#fff" stroke-width="2"/><text x="${R+8}" y="${y(se.v[last])+4}" font-size="11" font-weight="700" fill="${V7.ink}">${se.n?se.n:se.v[last]+unit}</text>`;
+   se.v.forEach((v,i)=>s+=`<circle cx="${x(i)}" cy="${y(v)}" r="9" fill="transparent"${tip7((se.n?se.n+" · ":"")+labels[i]+" : "+v+unit)}/>`)});
+  return vb7(W,H,s,label)+(series.length>1?leg7(series.map(se=>[se.n,se.c])):"")+tbl7(["",...series.map(se=>se.n||"Valeur")],labels.map((l,i)=>[l,...series.map(se=>se.v[i]+unit)]));
+}
+function seg7(){
+  const d=[["Révision",54,V7.b,"#fff"],["Projet de groupe",28,V7.o,"#fff"],["Réunion de club",12,V7.a,V7.ink],["Autre",6,V7.g,V7.ink]];let x=0,s="";
+  d.forEach(([n,v,c,t],i)=>{const w=v/100*320-(i<d.length-1?2:0);s+=`<rect x="${x}" y="0" width="${w}" height="44" rx="${i===0||i===d.length-1?4:0}" fill="${c}"${tip7(n+" : "+v+" %")}/>${w>30?`<text x="${x+8}" y="27" font-size="12" font-weight="800" fill="${t}">${v} %</text>`:""}`;x+=w+2});
+  return vb7(320,44,s,"Motifs de réservation : révision 54 %, projet 28 %, club 12 %, autre 6 %")+leg7(d.map(r=>[r[0],r[2]]))+tbl7(["Motif","Part"],d.map(r=>[r[0],r[1]+" %"]));
+}
+function hist7(){
+  const b=["½ h","1 h","1 h ½","2 h","2 h ½","3 h","3 h ½","4 h"],v=[40,120,180,150,70,35,15,8],W=320,H=160,L=30,B=H-22,T=8,bw=(W-L)/v.length,y=t=>B-t/200*(B-T);let s="";
+  [0,100,200].forEach(t=>s+=`<line x1="${L}" x2="${W}" y1="${y(t)}" y2="${y(t)}" stroke="${V7.grid}"/><text x="${L-5}" y="${y(t)+3}" font-size="10" text-anchor="end" fill="${V7.tx}">${t}</text>`);
+  v.forEach((t,i)=>{const x=L+i*bw+1;s+=`<path d="${topR(x,y(t),bw-2,B-y(t))}" fill="${V7.b}"${tip7(b[i]+" : "+t+" réservations")}/><text x="${x+bw/2-1}" y="${H-6}" font-size="9" text-anchor="middle" fill="${V7.tx}">${b[i]}</text>`});
+  return vb7(W,H,s,"Histogramme des durées de réservation : la plupart durent entre 1 h et 2 h")+tbl7(["Durée","Réservations"],b.map((l,i)=>[l,v[i]]));
+}
+function scat7(){
+  const p=[["Labo 2",20,94],["Salle 101",30,88],["Salle 102",30,81],["Salle 204",40,63],["Salle 205",40,70],["Salle 305",60,41],["Amphi A",120,76],["Amphi B",150,52],["Bibliothèque B",80,29],["Salle 110",25,90],["Salle 210",35,74],["Salle 310",60,48]];
+  const W=320,H=180,L=34,R=W-10,T=10,B=H-30,x=c=>L+c/160*(R-L),y=o=>B-o/100*(B-T);let s="";
+  [0,50,100].forEach(o=>s+=`<line x1="${L}" x2="${R}" y1="${y(o)}" y2="${y(o)}" stroke="${V7.grid}"/><text x="${L-5}" y="${y(o)+3}" font-size="10" text-anchor="end" fill="${V7.tx}">${o} %</text>`);
+  [0,40,80,120,160].forEach(c=>s+=`<text x="${x(c)}" y="${B+14}" font-size="10" text-anchor="middle" fill="${V7.tx}">${c}</text>`);
+  s+=`<text x="${R}" y="${H-2}" font-size="10" text-anchor="end" fill="${V7.tx}">capacité (places) →</text>`;
+  p.forEach(([n,c,o])=>s+=`<circle cx="${x(c)}" cy="${y(o)}" r="5" fill="${V7.b}" stroke="#fff" stroke-width="2"/><circle cx="${x(c)}" cy="${y(o)}" r="12" fill="transparent"${tip7(n+" : "+c+" places, "+o+" %")}/>`);
+  return vb7(W,H,s,"Nuage de points : plus la salle est grande, moins elle est occupée")+tbl7(["Salle","Places","Occupation"],p.map(r=>[r[0],r[1],r[2]+" %"]));
+}
+function div7(){
+  const d=[["Labo 2",19],["Salle 101",13],["Amphi A",1],["Salle 204",-12],["Salle 305",-34],["Bibliothèque B",-46]],rh=26,H=d.length*rh+22,C=225,k=1.6;let s=`<line x1="${C}" x2="${C}" y1="0" y2="${H-18}" stroke="${V7.tx}"/><text x="${C}" y="${H-4}" font-size="10" text-anchor="middle" fill="${V7.tx}">objectif 75 %</text>`;
+  d.forEach(([n,v],i)=>{const y=i*rh+3,w=Math.abs(v)*k;s+=`<text x="0" y="${y+13}" font-size="11" font-weight="600" fill="${V7.ink}">${n}</text>`+(v>=0?`<path d="${rightR(C,y+2,Math.max(w,2),14)}" fill="${V7.b}"${tip7(n+" : "+(75+v)+" % ("+(v>=0?"+":"")+v+" pts)")}/><text x="${C+Math.max(w,2)+4}" y="${y+13}" font-size="11" font-weight="700" fill="${V7.ink}">+${v}</text>`:`<path d="${leftR(C-w,y+2,w,14)}" fill="${V7.o}"${tip7(n+" : "+(75+v)+" % ("+v+" pts)")}/><text x="${C-w-4}" y="${y+13}" font-size="11" font-weight="700" fill="${V7.ink}" text-anchor="end">${v}</text>`)});
+  return vb7(320,H,s,"Écart de chaque salle à l’objectif de 75 % d’occupation")+leg7([["Au-dessus de l’objectif",V7.b],["En dessous",V7.o]])+tbl7(["Salle","Écart (pts)"],d.map(r=>[r[0],(r[1]>0?"+":"")+r[1]]));
+}
+function heat7(){
+  const J=["Lun","Mar","Mer","Jeu","Ven"],Hh=["8 h","10 h","12 h","14 h","16 h","18 h"],M=[[35,82,60,90,70,30],[40,88,55,94,76,35],[30,70,45,60,40,15],[45,92,62,97,80,38],[25,60,40,55,35,10]];
+  const L=34,cw=(320-L)/6,ch=24;let s="";const col=v=>V7.seq[Math.min(5,Math.floor(v/100*6))];
+  Hh.forEach((h,j)=>s+=`<text x="${L+j*cw+cw/2}" y="10" font-size="10" text-anchor="middle" fill="${V7.tx}">${h}</text>`);
+  M.forEach((r,i)=>{s+=`<text x="0" y="${18+i*ch+16}" font-size="10" fill="${V7.tx}">${J[i]}</text>`;r.forEach((v,j)=>s+=`<rect x="${L+j*cw+1}" y="${16+i*ch+1}" width="${cw-2}" height="${ch-2}" rx="3" fill="${col(v)}"${tip7(J[i]+" "+Hh[j]+" : "+v+" %")}/>`)});
+  return vb7(320,16+5*ch+2,s,"Carte de chaleur des réservations par jour et par créneau : pics le mardi et le jeudi à 10 h et 14 h")+`<div class="d7ramp"><span>0 %</span>${V7.seq.map(c=>`<i style="background:${c}"></i>`).join("")}<span>100 %</span></div>`+tbl7(["",...Hh],M.map((r,i)=>[J[i],...r.map(v=>v+" %")]));
+}
+function meter7(){
+  return `<div class="d7met"><div><span>Salles réservées aujourd’hui</span><b>38 / 52</b></div><div class="tr"${tip7("38 salles sur 52 : 73 %")}><i style="width:73%"></i></div></div><div class="d7met"><div><span>Créneaux de 18 h réservés</span><b>9 / 52</b></div><div class="tr"${tip7("9 sur 52 : 17 %")}><i style="width:17%"></i></div></div>`;
+}
+function table7(){
+  const r=[["Labo 2","Bât. A",20,"94 %","3 %"],["Salle 101","Bât. A",30,"88 %","6 %"],["Amphi A","Bât. A",120,"76 %","9 %"],["Salle 204","Bât. B",40,"63 %","14 %"],["Salle 305","Bât. B",60,"41 %","27 %"]];
+  return `<div class="d7tbw"><table class="d7tb"><thead><tr><th>Salle</th><th>Bâtiment</th><th class="n">Places</th><th class="n">Occupation</th><th class="n">No-show</th></tr></thead><tbody>${r.map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td><td class="n">${x[2]}</td><td class="n">${x[3]}</td><td class="n${parseInt(x[4])>15?" warn":""}">${x[4]}${parseInt(x[4])>15?" ⚠":""}</td></tr>`).join("")}</tbody></table></div>`;
+}
+const VZ7=[
+ {id:"v7-kpi",j:"Un chiffre clé",q:"« Est-ce que ça va, là, maintenant ? »",c:()=>statV7(),f:"Carte KPI (stat tile)",ok:"Un chiffre, sa tendance et une mini-courbe sur 12 périodes. C’est souvent la meilleure « visualisation ».",no:"Un graphique à une seule barre, une jauge décorative.",code:"HTML/CSS + sparkline (Chart.js type « line » sans axes)"},
+ {id:"v7-bar",j:"Comparer des catégories",q:"« Quelle salle est la plus occupée ? »",c:()=>hbar7([["Labo 2",94],["Salle 101",88],["Amphi A",76],["Salle 204",63],["Salle 305",41],["Bibliothèque B",29]],{label:"Occupation par salle, triée de la plus haute à la plus basse"}),f:"Barres horizontales triées",ok:"Toujours triées, une seule couleur, axe qui part de 0. Horizontales quand les noms sont longs.",no:"Une couleur différente par barre, l’ordre alphabétique.",code:"Chart.js « bar » + indexAxis:\"y\" · Vega-Lite mark:\"bar\""},
+ {id:"v7-line",j:"Une évolution dans le temps",q:"« Les réservations augmentent-elles ? »",c:()=>line7([{v:[610,640,655,700,690,760,720,780,800,770,840,880],c:V7.b}],["S1","S2","S3","S4","S5","S6","S7","S8","S9","S10","S11","S12"],{max:1000,label:"Réservations par semaine, de 610 à 880"}),f:"Courbe",ok:"Le temps toujours à l’horizontale, de gauche à droite. Une étiquette sur le dernier point suffit.",no:"Des barres pour 50 dates, un axe du temps irrégulier.",code:"Chart.js « line » · ECharts type:\"line\" · Vega-Lite mark:\"line\""},
+ {id:"v7-multi",j:"Comparer plusieurs séries dans le temps",q:"« Quel bâtiment progresse le plus ? »",c:()=>line7([{n:"Bât. A",v:[70,72,75,74,78,80,79,81],c:V7.b},{n:"Bât. C",v:[40,45,48,52,57,61,66,70],c:V7.a},{n:"Bât. B",v:[60,62,59,61,58,57,62,58],c:V7.o}],["S1","S2","S3","S4","S5","S6","S7","S8"],{unit:" %",label:"Occupation de 3 bâtiments sur 8 semaines"}),f:"Plusieurs courbes, étiquetées au bout",ok:"3 à 4 séries maximum, nommées au bout de la ligne (pas seulement dans la légende). Couleur fixe par série.",no:"8 courbes « spaghetti », des couleurs qui changent quand on filtre.",code:"Une série = un dataset · Vega-Lite encoding.color"},
+ {id:"v7-emph",j:"Une seule chose compte",q:"« Quelle salle pose problème ? »",c:()=>hbar7([["Salle 305",27],["Salle 204",14],["Amphi A",9],["Salle 101",6],["Labo 2",3]],{hl:0,lab:"hl",label:"Taux de non-présentation par salle, la salle 305 est mise en avant à 27 %"}),f:"Mise en avant (1 couleur + gris)",ok:"La forme la plus sous-utilisée : la donnée importante en couleur, tout le reste en gris.",no:"Mettre tout en couleur : plus rien ne ressort.",code:"backgroundColor calculé : d => d.salle===choix ? bleu : gris"},
+ {id:"v7-part",j:"La part d’un tout",q:"« Pourquoi les étudiants réservent-ils ? »",c:()=>seg7(),f:"Barre segmentée (6 parts max)",ok:"Une seule barre découpée, la valeur écrite dedans. Au-delà de 6 parts : on regroupe dans « Autre ».",no:"Un camembert pour comparer des parts proches (voir les pièges).",code:"Chart.js « bar » stacked:true · Vega-Lite mark:\"bar\" + stack"},
+ {id:"v7-hist",j:"Une distribution",q:"« Combien de temps dure une réservation ? »",c:()=>hist7(),f:"Histogramme",ok:"Des intervalles réguliers, des barres collées. Montre la forme : la plupart des réservations durent 1 h à 2 h.",no:"Afficher seulement la moyenne : elle cache la forme.",code:"Agréger en intervalles (bin) côté serveur · Vega-Lite bin:true"},
+ {id:"v7-scat",j:"Une relation entre deux mesures",q:"« Les grandes salles sont-elles moins occupées ? »",c:()=>scat7(),f:"Nuage de points",ok:"Une mesure par axe, un point par élément, le nom au survol. Montre une tendance, pas une cause.",no:"Relier les points par une ligne, conclure « A cause B ».",code:"Chart.js « scatter » · Vega-Lite mark:\"point\""},
+ {id:"v7-div",j:"Un écart à un objectif",q:"« Quelles salles sont sous l’objectif ? »",c:()=>div7(),f:"Barres divergentes",ok:"Un axe central = l’objectif. Deux couleurs opposées (bleu / orange), jamais une couleur au milieu.",no:"Rouge / vert seuls : 8 % des hommes ne les distinguent pas.",code:"Calculer valeur − objectif, barres de part et d’autre de 0"},
+ {id:"v7-heat",j:"Une intensité sur une grille",q:"« À quelle heure y a-t-il le plus de monde ? »",c:()=>heat7(),f:"Carte de chaleur",ok:"Une seule teinte, du clair (peu) au foncé (beaucoup), avec la légende de l’échelle.",no:"Un arc-en-ciel : l’œil ne sait pas quel est « le plus ».",code:"ECharts type:\"heatmap\" · Vega-Lite mark:\"rect\" + color quantitative"},
+ {id:"v7-met",j:"Un ratio face à une limite",q:"« Reste-t-il des salles aujourd’hui ? »",c:()=>meter7(),f:"Jauge linéaire (meter)",ok:"Une barre de progression : la piste et le remplissage dans la même teinte, la valeur écrite.",no:"Un camembert à 2 parts, un compteur de vitesse décoratif.",code:"&lt;meter&gt; ou &lt;progress&gt; HTML, ou une div en width:%"},
+ {id:"v7-tab",j:"Le détail ligne par ligne",q:"« Quelles sont les valeurs exactes ? »",c:()=>table7(),f:"Tableau",ok:"Nombres alignés à droite en chiffres tabulaires, un signal (⚠) sur ce qui dépasse le seuil, tri au clic.",no:"Un graphique quand l’utilisateur doit lire des valeurs précises.",code:"&lt;table&gt; + tri côté client, pagination côté serveur"}];
+function cat7Block(){
+  return `${nt7(3,"n7-3","Le cœur du cours","Choisir la bonne visualisation")}
+  <p class="stmt">On ne choisit pas un graphique parce qu’il est joli : on le choisit selon la question.</p>
+  <p class="lbl">Je veux montrer… (clique : la bonne forme s’affiche)</p>
+  <div class="d7pick" role="group" aria-label="Choisir une intention">${VZ7.map(v=>`<button type="button" data-to="${v.id}">${v.j}</button>`).join("")}</div>
+  <div class="d7cat">${VZ7.map(v=>`<article class="d7vz" id="${v.id}"><header><small>${v.j}</small><h4>${v.f}</h4><p class="d7q">${v.q}</p></header><div class="d7v">${v.c()}</div><dl><dt>✓ Bonne pratique</dt><dd>${v.ok}</dd><dt class="x">✕ À éviter</dt><dd>${v.no}</dd><dt class="c">&lt;/&gt; En code</dt><dd><code>${v.code}</code></dd></dl></article>`).join("")}</div>
+  <div class="tip"><b>Toutes les données sont celles de SalleLibre :</b> survole (ou parcours au clavier avec Tab) chaque graphique pour lire les valeurs, et ouvre « Voir les données » : un dashboard accessible propose toujours le tableau à côté du graphique.</div>
+  </div>`;
+}
+/* ----- 4. Les pièges ----- */
+function pie7(){
+  const d=[22,19,17,15,12,9,6],cs=["#2a78d6","#eb6834","#1baf7a","#eda100","#e87ba4","#008300","#6250d6"],n=["Salle 101","Labo 2","Amphi A","Salle 204","Salle 205","Salle 305","Biblio B"];let a=-90,s="";
+  d.forEach((v,i)=>{const b=a+v*3.6,p=t=>[90+70*Math.cos(t*Math.PI/180),80+70*Math.sin(t*Math.PI/180)],[x1,y1]=p(a),[x2,y2]=p(b);s+=`<path d="M90,80L${x1},${y1}A70,70 0 ${v>50?1:0} 1 ${x2},${y2}Z" fill="${cs[i]}" stroke="#fff" stroke-width="1.5"${tip7(n[i]+" : "+v+" %")}/>`;a=b});
+  return vb7(320,160,s+n.map((t,i)=>`<rect x="186" y="${18+i*18}" width="10" height="10" rx="2" fill="${cs[i]}"/><text x="202" y="${27+i*18}" font-size="11" fill="${V7.ink}">${t}</text>`).join(""),"Mauvais exemple : camembert à 7 parts");
+}
+function trunc7(from){
+  const top=from?85:100,W=320,H=150,L=36,B=H-22,T=10,y=v=>B-(v-from)/(top-from)*(B-T),d=[["Bât. A",81],["Bât. B",78]];let s="";
+  [from,from+(top-from)/2,top].forEach(t=>s+=`<line x1="${L}" x2="${W}" y1="${y(t)}" y2="${y(t)}" stroke="${V7.grid}"/><text x="${L-5}" y="${y(t)+3}" font-size="10" text-anchor="end" fill="${V7.tx}">${Math.round(t)} %</text>`);
+  d.forEach(([n,v],i)=>{const x=L+30+i*120;s+=`<path d="${topR(x,y(v),70,B-y(v))}" fill="${V7.b}"${tip7(n+" : "+v+" %")}/><text x="${x+35}" y="${H-6}" font-size="11" text-anchor="middle" fill="${V7.ink}" font-weight="700">${n} · ${v} %</text>`});
+  return vb7(W,H,s,from?"Mauvais exemple : axe qui commence à 75 %":"Bon exemple : axe qui commence à 0");
+}
+function dual7(){
+  const W=320,H=150,L=36,R=W-36,B=H-22,T=10,n=8,x=i=>L+i*(R-L)/(n-1),r=[610,640,700,690,760,780,800,880],q=[18,15,16,12,13,10,9,8];let s="";
+  [0,.5,1].forEach(k=>{const yy=B-k*(B-T);s+=`<line x1="${L}" x2="${R}" y1="${yy}" y2="${yy}" stroke="${V7.grid}"/><text x="${L-5}" y="${yy+3}" font-size="10" text-anchor="end" fill="${V7.b}">${Math.round(600+k*300)}</text><text x="${R+5}" y="${yy+3}" font-size="10" fill="${V7.o}">${Math.round(k*20)} %</text>`});
+  s+=`<polyline points="${r.map((v,i)=>x(i)+","+(B-(v-600)/300*(B-T))).join(" ")}" fill="none" stroke="${V7.b}" stroke-width="2"/><polyline points="${q.map((v,i)=>x(i)+","+(B-v/20*(B-T))).join(" ")}" fill="none" stroke="${V7.o}" stroke-width="2"/><text x="${(L+R)/2}" y="${H-6}" font-size="10" text-anchor="middle" fill="${V7.tx}">Les courbes se croisent… et alors ?</text>`;
+  return vb7(W,H,s,"Mauvais exemple : graphique à deux axes verticaux");
+}
+function trap7Block(){
+  const P=[["Le camembert à 7 parts","Impossible de dire si « Labo 2 » est plus grand qu’« Amphi A ». L’œil compare mal les angles, et 7 couleurs fatiguent.",pie7(),"Des barres triées : l’ordre saute aux yeux, une seule couleur.",hbar7([["Salle 101",22],["Labo 2",19],["Amphi A",17],["Salle 204",15],["Salle 205",12],["Salle 305",9],["Biblio B",6]],{label:"Bon exemple : barres triées"})],
+   ["L’axe tronqué","L’axe va de 75 à 85 % : le bâtiment A semble 2 fois plus occupé que le B. En réalité : 81 % contre 78 %.",trunc7(75),"Les barres partent toujours de 0. La différence réelle (3 points) apparaît à sa vraie taille.",trunc7(0)],
+   ["Les deux axes verticaux","Deux échelles choisies au hasard : le croisement des courbes ne veut rien dire, mais tout le monde va le commenter.",dual7(),"Deux petits graphiques l’un sous l’autre, chacun avec son axe.",line7([{v:[610,640,700,690,760,780,800,880],c:V7.b,n:"Résa"}],["S1","S2","S3","S4","S5","S6","S7","S8"],{min:500,max:900,h:110,label:"Réservations par semaine"})+line7([{v:[18,15,16,12,13,10,9,8],c:V7.o,n:"No-show"}],["S1","S2","S3","S4","S5","S6","S7","S8"],{max:20,unit:" %",h:110,label:"Taux de non-présentation par semaine"})]];
+  return `${nt7(4,"n7-4","Ce qui trompe l’utilisateur","Les pièges classiques")}
+  <p class="stmt">Un mauvais graphique est pire que pas de graphique : il fait prendre une mauvaise décision.</p>
+  ${P.map(p=>`<p class="lbl">${p[0]}</p><div class="d7bad"><div class="b"><span class="tag">✕ À éviter</span><div class="d7v">${p[2]}</div><p>${p[1]}</p></div><div class="g"><span class="tag">✓ À faire</span><div class="d7v">${p[4]}</div><p>${p[3]}</p></div></div>`).join("")}
+  <p class="note">Les autres pièges à connaître : la 3D (elle déforme les tailles), l’arc-en-ciel sur une échelle de valeurs, un chiffre écrit sur chaque point, des couleurs qui changent quand on filtre, une info donnée seulement par la couleur.</p>
+  </div>`;
+}
+/* ----- 5. Vues liées : démo interactive ----- */
 const D7={Tous:{o:72,r:148,n:12,to:"+6",tr:"+18",tn:"−2",b:[45,88,64,92,58]},"Bâtiment A":{o:81,r:96,n:9,to:"+9",tr:"+14",tn:"−3",b:[52,95,70,97,66]},"Bâtiment B":{o:58,r:52,n:18,to:"−4",tr:"+4",tn:"+3",b:[33,74,52,83,41]}};
 const H7=["8 h","10 h","12 h","14 h","16 h"];
 function live7Block(){
-  return `${nt7(3,"n7-3","État · logique · vues","Les vues liées : essaie !")}
+  return `${nt7(5,"n7-5","État · logique · vues","Les vues liées : essaie !")}
   <p class="stmt">Un filtre global change toutes les vues en même temps.</p>
   <p class="note" style="margin:0 0 12px">Clique sur un bâtiment (état <b>global</b>) : les 3 cartes et le graphique changent ensemble. Survole une barre (état <b>local</b>) : seule cette barre réagit. Regarde la boîte noire : c’est la « mémoire » du dashboard.</p>
   <div class="d7db" id="d7db"><div class="d7top"><h4>SalleLibre · Administration</h4><div class="d7chips" role="group" aria-label="Filtre global : bâtiment">${Object.keys(D7).map((k,i)=>`<button type="button" data-f="${k}" aria-pressed="${i===0}">${k}</button>`).join("")}</div></div>
@@ -1066,8 +1286,112 @@ function live7Block(){
   <p class="note">C’est la coordination dont parle le cours : <b>état</b> (le filtre), <b>logique</b> (recalculer les chiffres), <b>vues</b> (les cartes et le graphique). Si l’une des trois n’est pas coordonnée, le dashboard ment.</p>
   </div>`;
 }
+/* ----- 6. Local ou global, et le théâtre ----- */
+function lg7Block(){
+  const T=[["Choisir le bâtiment",1,"Garder : il change la décision « où ouvrir une salle »."],["Choisir la couleur des graphiques",0,"Supprimer : aucune décision ne change. C’est de la décoration."],["Choisir la période (semaine / mois)",1,"Garder : Moussa compare cette semaine à la précédente."],["Filtrer par couleur des murs de la salle",0,"Supprimer : on peut, mais ça ne sert à rien. Théâtre."],["Trier le tableau des salles par occupation",1,"Garder, en état local : il ne touche que le tableau."]];
+  return `${nt7(6,"n7-6","Où placer chaque contrôle ?","État local, état global, et le théâtre")}
+  <p class="stmt">L’emplacement d’un contrôle dit jusqu’où il agit.</p>
+  <div class="d7lg"><div class="d7loc"><h4>État local · dans la carte</h4>Il ne change qu’une vue. Objectif : un retour visuel immédiat.<ul><li>Survoler une barre pour voir sa valeur</li><li>Trier le tableau d’une carte</li><li>Ouvrir le détail d’une ligne</li></ul></div>
+  <div class="d7glo"><h4>État global · dans la barre du haut</h4>Il change la donnée de tout le dashboard. Objectif : une histoire cohérente.<ul><li>Choisir le bâtiment ou la période</li><li>Changer d’année</li><li>Choisir un scénario (prévision)</li></ul></div></div>
+  <p class="lbl">À toi : garder ou supprimer ? Clique pour voir la réponse.</p>
+  <div class="d7th">${T.map(t=>`<button type="button" class="${t[1]?"k":"x"}" aria-expanded="false"><span class="t">${t[1]?"✓":"✕"}</span><b>${t[0]}</b><span class="v">${t[2]}</span></button>`).join("")}</div>
+  <div class="tip"><b>Exploration guidée :</b> pour un public de direction, au lieu de 50 filtres, 3 paramètres directeurs et un ordre de lecture : performance passée → prévision → décision. C’est un user flow (séance 6), appliqué à un dashboard.</div>
+  </div>`;
+}
+/* ----- 7. Les états d’une carte ----- */
+function st7Block(){
+  return `${nt7(7,"n7-7","La performance se voit aussi","Les 4 états d’une carte")}
+  <p class="stmt">3 secondes sans retour, et le dashboard est mort.</p>
+  <div class="d7st">
+   <div><small>Normal</small><span class="big">72 %</span><p class="d7up">▲ +6 pts vs semaine dernière</p></div>
+   <div aria-label="Chargement"><small>Chargement</small><div class="d7sk" style="width:70%;height:26px"></div><div class="d7sk" style="width:50%"></div><p style="color:var(--muted)">Un squelette au premier chargement, pas une page blanche.</p></div>
+   <div><small>Vide</small><p>Aucune réservation pour le Bâtiment C cette semaine.</p><span class="btn7">Voir tous les bâtiments</span></div>
+   <div><small>Erreur</small><p>Données indisponibles depuis 10:42. Les chiffres affichés datent d’hier.</p><span class="btn7">Réessayer</span></div></div>
+  <p class="note">Heuristique n° 1 : la visibilité de l’état du système. Un état vide ou une erreur doit dire ce qui se passe et quoi faire ensuite (séance 3). Quand on change de filtre, on garde l’ancien affichage en transparence pendant le calcul, sans faire clignoter un squelette. Dans Figma, ce sont simplement des variantes du composant « Carte KPI ».</p>
+  </div>`;
+}
+/* ----- 8. La recette Figma ----- */
+function fig7Block(){
+  return `${nt7(8,"n7-8","Sans écrire de code","Dans Figma : variables, actions, composants")}
+  <p class="stmt">État = variable. Logique = action. Vue = composant.</p>
+  <div class="d7fl" aria-label="Schéma : la puce déclenche Set variable, qui modifie la variable filtre, liée aux composants"><span>Puce « Bâtiment A »<small>On click</small></span><i>→</i><span>Set variable<small>filtre = « Bâtiment A »</small></span><i>→</i><span class="v7">Variable <b>filtre</b><small>l’état global</small></span><i>→</i><span>Toutes les instances liées<small>changent de variante</small></span></div>
+  <ol class="d7rc">
+   <li><b>L’état.</b> Panneau <kbd>Local variables</kbd> (cliquer dans le vide du canevas, puis dans le panneau de droite) → nouvelle collection « Dashboard » → variable de type <b>String</b> nommée <b>filtre</b>, valeur « Tous ».</li>
+   <li><b>Les vues.</b> Le composant « Graphique barres » a une propriété de variante <b>Filtre</b> = Tous / Bâtiment A / Bâtiment B, avec les mêmes noms que les valeurs de la variable. Sur chaque instance, clique sur l’icône variable à côté de la propriété et choisis <b>filtre</b>. Fais pareil pour les cartes KPI.</li>
+   <li><b>La logique.</b> Onglet <kbd>Prototype</kbd>, sélectionne une puce → <kbd>On click</kbd> → <kbd>Set variable</kbd> → filtre = « Bâtiment A ». Pour la puce active, utilise une variante Sélectionnée, ou une action <kbd>Conditional</kbd> : si filtre = « Bâtiment A ».</li>
+   <li><b>L’état local.</b> Dans le composant Barre, une variante Survol avec l’infobulle, puis <kbd>While hovering</kbd> → <kbd>Change to</kbd> Survol. C’est un composant interactif : il marche dans toutes ses instances.</li>
+   <li><b>Le chargement.</b> Sur la carte en état Chargement : <kbd>After delay</kbd> 800 ms → <kbd>Change to</kbd> Normal, en Smart animate. Lance la présentation <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Entrée</kbd> et vérifie que tout est coordonné.</li>
+  </ol>
+  <div class="tip"><b>Plan B si la liaison variable ↔ variante ne marche pas :</b> duplique la frame du dashboard une fois par valeur du filtre (« Dashboard · Tous », « Dashboard · A »…) et relie chaque puce à sa frame avec <b>Navigate to</b>. C’est plus long à maintenir, mais le résultat est le même pour le test. Pour les graphiques, tu peux aussi chercher « chart » dans les plugins de Figma Community, à condition de citer la source et d’appliquer ta charte.</div>
+  </div>`;
+}
+/* ----- 9. Pour les développeurs ----- */
+function dev7Block(){
+  const L=[["Chart.js","Simple, rapide à prendre en main, rendu canvas","Un premier dashboard web"],["Apache ECharts","Très complet, gros volumes, cartes de chaleur, zoom","Un dashboard riche"],["Recharts / Nivo","Composants React déclaratifs","Une app React"],["D3.js","Tout sur mesure, impératif, puissant mais long","Une visualisation unique"],["Vega-Lite / Altair","Déclaratif pur (JSON ou Python)","Explorer vite, prototyper"],["Plotly Dash / Streamlit","Dashboard complet en Python","Data science, outils internes"],["Power BI, Metabase, Superset","Outils BI sans code","Rapports métier, pas d’app à coder"]];
+  return `${nt7(9,"n7-9","Tu es aussi développeur","Du Figma au code : maîtriser le dashboarding")}
+  <p class="stmt">Le designer décrit <i>quoi</i> montrer. Le code doit garder la même logique : un état, une logique, des vues.</p>
+  <p class="lbl">Deux philosophies pour dessiner un graphique</p>
+  <div class="d7code"><div><b>Impérative : tu dis COMMENT dessiner</b><pre><code>const ctx = canvas.getContext("2d");
+data.forEach((d, i) =&gt; {
+  ctx.fillStyle = d.category === filtre ? "#2a78d6" : "#C9CEDB";
+  ctx.fillRect(40 + i * 30, 200 - d.sales, 20, d.sales);
+});
+// Le filtre change ? Tout effacer, tout redessiner,
+// recalculer l’axe, la légende, les infobulles…</code></pre></div>
+  <div><b>Déclarative : tu dis QUOI montrer</b><pre><code>{
+  "data": {"url": "ventes.csv"},
+  "params": [{"name": "cat", "bind": "legend",
+    "select": {"type": "point", "fields": ["category"]}}],
+  "mark": "line",
+  "encoding": {
+    "x": {"field": "date", "type": "temporal"},
+    "y": {"field": "sales", "type": "quantitative"},
+    "color": {"field": "category"},
+    "opacity": {"condition": {"param": "cat", "value": 1}, "value": 0.2}
+  }
+}</code></pre></div></div>
+  <p class="note">À droite, une spécification Vega-Lite : on décrit l’encodage, la bibliothèque s’occupe de dessiner et de mettre à jour. C’est la même idée qu’une maquette Figma bien spécifiée.</p>
+  <p class="lbl">État → logique → vues, en code (c’est ce que fait la démo de la partie 5)</p>
+  <div class="d7code one"><div><pre><code>const state = { batiment: "Tous", periode: "semaine" };   // ÉTAT : une seule source de vérité
+const views = [kpiOccupation, kpiReservations, graphCreneaux];
+
+async function setState(patch) {
+  Object.assign(state, patch);
+  views.forEach(v =&gt; v.dim(true));            // garder l’ancien affichage, en transparence
+  const data = await fetchDashboard(state);   // LOGIQUE : une requête, agrégée côté serveur
+  views.forEach(v =&gt; v.render(data));         // VUES : toutes rendues depuis le même état
+}
+chips.forEach(c =&gt; c.onclick = () =&gt; setState({ batiment: c.dataset.f }));</code></pre></div></div>
+  <p class="lbl">Quelle bibliothèque ?</p>
+  <div class="d7tbw"><table class="d7tb"><thead><tr><th>Outil</th><th>Points forts</th><th>Pour…</th></tr></thead><tbody>${L.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")}</tbody></table></div>
+  <div class="d7dev">
+   <div><b>⚡ Performance</b><ul><li>Agréger côté serveur : le navigateur reçoit 12 points, pas 100 000 lignes.</li><li>Une requête par changement d’état, pas une par graphique.</li><li>Attendre 300 ms (debounce) sur les champs de recherche.</li><li>Mettre en cache les filtres fréquents. Objectif : réponse en moins d’1 s.</li></ul></div>
+   <div><b>♿ Accessibilité</b><ul><li>Chaque graphique a son tableau équivalent.</li><li>Le clavier (Tab) affiche la même infobulle que la souris.</li><li>Jamais l’information par la seule couleur : texte, icône, étiquette.</li><li>Un <code>aria-label</code> qui dit le message du graphique.</li></ul></div>
+   <div><b>🤝 Passation (handoff)</b><ul><li>Les variables Figma deviennent des variables CSS (<code>--serie-1</code>…).</li><li>Le Dev Mode de Figma donne tailles et espacements.</li><li>Une fiche KPI par carte (ci-dessous) : sans elle, le développeur invente la formule.</li></ul></div></div>
+  <p class="lbl">La fiche KPI : le contrat entre le designer et le développeur</p>
+  <div class="d7tbw"><table class="d7tb d7fk"><tbody>${[["Nom","Taux d’occupation"],["Décision","Faut-il ouvrir une salle de plus ?"],["Formule","heures réservées ÷ heures disponibles, sur la période choisie"],["Source","tables <code>reservations</code> et <code>salles</code>"],["Fraîcheur","recalculé toutes les 15 min"],["Seuils","&lt; 50 % : sous-utilisé · 50 à 85 % : normal · &gt; 85 % : alerte"],["Visualisation","carte KPI + tendance + mini-courbe sur 12 semaines"],["États","chargement · vide (aucune salle ouverte) · erreur (données de plus d’1 h)"]].map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join("")}</tbody></table></div>
+  </div>`;
+}
+function cours7(s){
+  const plan=[["n7-1","La voiture","Décider, pas tout montrer"],["n7-2","Décisions et KPI","Si…, alors je…"],["n7-3","Choisir la viz","12 formes, 12 questions"],["n7-4","Les pièges","Camembert, axe tronqué, 2 axes"],["n7-5","Vues liées","Démo interactive"],["n7-6","Local ou global","Et le théâtre"],["n7-7","Les états","Chargement, vide, erreur"],["n7-8","Dans Figma","Variables, actions, composants"],["n7-9","Pour les devs","Code, performance, fiche KPI"]];
+  return `<div class="cards c4">${s.cours.map(c=>`<article class="cc"><h3>${c[0]}</h3><p>${c[1]}</p></article>`).join("")}</div>
+  <nav class="plan" aria-label="Plan du cours" style="margin-top:22px">${plan.map((p,k)=>`<a href="#${p[0]}"><b>${k+1}</b><span>${p[1]}</span><small>${p[2]}</small></a>`).join("")}</nav>
+  ${an7Block()}${kpi7Block()}${cat7Block()}${trap7Block()}${live7Block()}${lg7Block()}${st7Block()}${fig7Block()}${dev7Block()}
+  <div class="defi" style="margin-top:28px"><b>✏️ À toi · 5 min</b>Sur une feuille, écris qui pilote ton app et les 3 décisions qu’il prend. Pour chaque décision, choisis une forme dans le catalogue de la partie 3, puis dessine en blocs où irait chaque chiffre sur l’écran. Tu reprendras ce croquis dans l’atelier A.</div>`;
+}
 function init7(){
   document.querySelectorAll(".plan a").forEach(a=>a.onclick=e=>{e.preventDefault();const el=document.getElementById(a.getAttribute("href").slice(1));if(el)el.scrollIntoView({behavior:"smooth"})});
+  const rv=document.getElementById("d7rev"); if(rv)rv.onclick=()=>{document.getElementById("d7ans").hidden=false;document.getElementById("d7xl").classList.add("show");rv.disabled=true};
+  /* infobulles des graphiques (souris et clavier) */
+  let tp=document.getElementById("d7tip"); if(!tp){tp=document.createElement("div");tp.id="d7tip";tp.setAttribute("role","tooltip");document.body.appendChild(tp)}
+  const sc=document.getElementById("c7");
+  if(sc){const show=(el,x,y)=>{tp.textContent=el.dataset.tip;tp.style.opacity=1;const w=tp.offsetWidth;tp.style.left=Math.max(8,Math.min(innerWidth-w-8,x-w/2))+"px";tp.style.top=Math.max(8,y-40)+"px"};
+   sc.addEventListener("mousemove",e=>{const el=e.target.closest("[data-tip]");if(el)show(el,e.clientX,e.clientY);else tp.style.opacity=0});
+   sc.addEventListener("mouseleave",()=>tp.style.opacity=0);
+   sc.addEventListener("focusin",e=>{const el=e.target.closest("[data-tip]");if(!el)return;const r=el.getBoundingClientRect();show(el,r.left+r.width/2,r.top)});
+   sc.addEventListener("focusout",()=>tp.style.opacity=0);
+   addEventListener("scroll",()=>tp.style.opacity=0,{passive:true});}
+  document.querySelectorAll(".d7pick button").forEach(b=>b.onclick=()=>{const el=document.getElementById(b.dataset.to);if(!el)return;document.querySelectorAll(".d7pick button").forEach(x=>x.setAttribute("aria-pressed",x===b));el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("d7hl");void el.offsetWidth;el.classList.add("d7hl")});
   const db=document.getElementById("d7db"); if(!db)return;
   let f="Tous", hov=null;
   const tr=(id,v,good)=>{const el=document.getElementById(id),up=v.startsWith("+");el.textContent=(up?"▲ ":"▼ ")+v+(id==="d7tr"?"":" pts")+" vs semaine dernière";el.className=(up===good)?"d7up":"d7dn"};
@@ -1082,52 +1406,6 @@ function init7(){
   db.querySelectorAll(".d7bar").forEach(b=>{const on=()=>{hov=+b.dataset.k;stx()},off=()=>{hov=null;stx()};b.onmouseenter=on;b.onfocus=on;b.onmouseleave=off;b.onblur=off});
   draw(false);
   document.querySelectorAll(".d7th button").forEach(b=>b.onclick=()=>{b.classList.add("on");b.setAttribute("aria-expanded","true")});
-}
-/* 4. Local ou global, et le théâtre */
-function lg7Block(){
-  const T=[["Choisir le bâtiment",1,"Garder : il change la décision « où ouvrir une salle ».",],["Choisir la couleur des graphiques",0,"Supprimer : aucune décision ne change. C’est de la décoration."],["Choisir la période (semaine / mois)",1,"Garder : Moussa compare cette semaine à la précédente."],["Filtrer par couleur des murs de la salle",0,"Supprimer : on peut, mais ça ne sert à rien. Théâtre."],["Trier le tableau des salles par occupation",1,"Garder, en état local : il ne touche que le tableau."]];
-  return `${nt7(4,"n7-4","Où placer chaque contrôle ?","État local, état global, et le théâtre")}
-  <p class="stmt">L’emplacement d’un contrôle dit jusqu’où il agit.</p>
-  <div class="d7lg"><div class="d7loc"><h4>État local · dans la carte</h4>Il ne change qu’une vue. Objectif : un retour visuel immédiat.<ul><li>Survoler une barre pour voir sa valeur</li><li>Trier le tableau d’une carte</li><li>Ouvrir le détail d’une ligne</li></ul></div>
-  <div class="d7glo"><h4>État global · dans la barre du haut</h4>Il change la donnée de tout le dashboard. Objectif : une histoire cohérente.<ul><li>Choisir le bâtiment ou la période</li><li>Changer d’année</li><li>Choisir un scénario (prévision)</li></ul></div></div>
-  <p class="lbl">À toi : garder ou supprimer ? Clique pour voir la réponse.</p>
-  <div class="d7th">${T.map(t=>`<button type="button" class="${t[1]?"k":"x"}" aria-expanded="false"><span class="t">${t[1]?"✓":"✕"}</span><b>${t[0]}</b><span class="v">${t[2]}</span></button>`).join("")}</div>
-  <div class="tip"><b>Exploration guidée :</b> pour un public de direction, au lieu de 50 filtres, 3 paramètres directeurs et un ordre de lecture : performance passée → prévision → décision. C’est un user flow (séance 6), appliqué à un dashboard.</div>
-  </div>`;
-}
-/* 5. Les états d’une carte */
-function st7Block(){
-  return `${nt7(5,"n7-5","La performance se voit aussi","Les 4 états d’une carte")}
-  <p class="stmt">3 secondes sans retour, et le dashboard est mort.</p>
-  <div class="d7st">
-   <div><small>Normal</small><span class="big">72 %</span><p class="d7up">▲ +6 pts vs semaine dernière</p></div>
-   <div aria-label="Chargement"><small>Chargement</small><div class="d7sk" style="width:70%;height:26px"></div><div class="d7sk" style="width:50%"></div><p style="color:var(--muted)">Un squelette, pas une page blanche.</p></div>
-   <div><small>Vide</small><p>Aucune réservation pour le Bâtiment C cette semaine.</p><span class="btn7">Voir tous les bâtiments</span></div>
-   <div><small>Erreur</small><p>Données indisponibles depuis 10:42. Les chiffres affichés datent d’hier.</p><span class="btn7">Réessayer</span></div></div>
-  <p class="note">Heuristique n° 1 : la visibilité de l’état du système. Un état vide ou une erreur doit dire ce qui se passe et quoi faire ensuite (séance 3). Dans Figma, ce sont simplement des variantes du composant « Carte KPI ».</p>
-  </div>`;
-}
-/* 6. La recette Figma */
-function fig7Block(){
-  return `${nt7(6,"n7-6","Sans écrire de code","Dans Figma : variables, actions, composants")}
-  <p class="stmt">État = variable. Logique = action. Vue = composant.</p>
-  <div class="d7fl" aria-label="Schéma : la puce déclenche Set variable, qui modifie la variable filtre, liée aux composants"><span>Puce « Bâtiment A »<small>On click</small></span><i>→</i><span>Set variable<small>filtre = « Bâtiment A »</small></span><i>→</i><span class="v7">Variable <b>filtre</b><small>l’état global</small></span><i>→</i><span>Toutes les instances liées<small>changent de variante</small></span></div>
-  <ol class="d7rc">
-   <li><b>L’état.</b> Panneau <kbd>Local variables</kbd> (cliquer dans le vide du canevas, puis dans le panneau de droite) → nouvelle collection « Dashboard » → variable de type <b>String</b> nommée <b>filtre</b>, valeur « Tous ».</li>
-   <li><b>Les vues.</b> Le composant « Graphique barres » a une propriété de variante <b>Filtre</b> = Tous / Bâtiment A / Bâtiment B, avec les mêmes noms que les valeurs de la variable. Sur chaque instance, clique sur l’icône variable à côté de la propriété et choisis <b>filtre</b>. Fais pareil pour les cartes KPI.</li>
-   <li><b>La logique.</b> Onglet <kbd>Prototype</kbd>, sélectionne une puce → <kbd>On click</kbd> → <kbd>Set variable</kbd> → filtre = « Bâtiment A ». Pour la puce active, utilise une variante Sélectionnée, ou une action <kbd>Conditional</kbd> : si filtre = « Bâtiment A ».</li>
-   <li><b>L’état local.</b> Dans le composant Barre, une variante Survol avec l’infobulle, puis <kbd>While hovering</kbd> → <kbd>Change to</kbd> Survol. C’est un composant interactif : il marche dans toutes ses instances.</li>
-   <li><b>Le chargement.</b> Sur la carte en état Chargement : <kbd>After delay</kbd> 800 ms → <kbd>Change to</kbd> Normal, en Smart animate. Lance la présentation <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Entrée</kbd> et vérifie que tout est coordonné.</li>
-  </ol>
-  <div class="tip"><b>Plan B si la liaison variable ↔ variante ne marche pas :</b> duplique la frame du dashboard une fois par valeur du filtre (« Dashboard · Tous », « Dashboard · A »…) et relie chaque puce à sa frame avec <b>Navigate to</b>. C’est plus long à maintenir, mais le résultat est le même pour le test. Pour les graphiques, tu peux aussi chercher « chart » dans les plugins de Figma Community, à condition de citer la source et d’appliquer ta charte.</div>
-  </div>`;
-}
-function cours7(s){
-  const plan=[["n7-1","La voiture","Décider, pas tout montrer"],["n7-2","Décisions et KPI","Puis la bonne forme"],["n7-3","Vues liées","Démo interactive"],["n7-4","Local ou global","Et le théâtre"],["n7-5","Les états","Chargement, vide, erreur"],["n7-6","Dans Figma","Variables, actions, composants"]];
-  return `<div class="cards c4">${s.cours.map(c=>`<article class="cc"><h3>${c[0]}</h3><p>${c[1]}</p></article>`).join("")}</div>
-  <nav class="plan" aria-label="Plan du cours" style="margin-top:22px">${plan.map((p,k)=>`<a href="#${p[0]}"><b>${k+1}</b><span>${p[1]}</span><small>${p[2]}</small></a>`).join("")}</nav>
-  ${an7Block()}${kpi7Block()}${live7Block()}${lg7Block()}${st7Block()}${fig7Block()}
-  <div class="defi" style="margin-top:28px"><b>✏️ À toi · 5 min</b>Sur une feuille, écris qui pilote ton app et les 3 décisions qu’il prend. Puis dessine en blocs où irait chaque chiffre sur l’écran. Tu reprendras ce croquis dans l’atelier A.</div>`;
 }
 
 /* ===== État ===== */
@@ -1724,6 +2002,7 @@ function seance(i){
   const sec=b=>{
    if(b.k==="w")return `<section class="sec" id="w${n}">${head(b)}
    <p class="sub">Avant de commencer, une question pour voir ce que tu sais déjà. Se tromper fait partie du jeu. Ces questions t’entraînent aussi pour le QCM (20 % de la note).</p>
+   ${b.x?b.x():""}
    <div class="quiz" data-a="${s.q[2]}"><div class="qn">Question 1 sur 1</div><h3>${s.q[0]}</h3>
     ${s.q[1].map((o,k)=>`<button class="opt" type="button" data-k="${k}"><b>${L[k]}</b>${o}</button>`).join("")}
     <div class="why" aria-live="polite">${s.q[3]}</div></div></section>`;
