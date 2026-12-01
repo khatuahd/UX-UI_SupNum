@@ -770,10 +770,10 @@ details.memo summary::-webkit-details-marker{display:none}
 .d7th button{font:inherit;text-align:left;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start;border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 14px;cursor:pointer}
 .d7th button b{font-size:15px}
 .d7th button .v{grid-column:2;font-size:14px;color:var(--muted);font-weight:600;display:none}
-.d7th button.on .v{display:block}
+.d7th button.d7on .v{display:block}
 .d7th button .t{width:26px;height:26px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:13px;grid-row:span 2}
-.d7th button.on.k .t{background:var(--p2);color:#fff}
-.d7th button.on.x .t{background:#B42318;color:#fff}
+.d7th button.d7on.k .t{background:var(--p2);color:#fff}
+.d7th button.d7on.x .t{background:#B42318;color:#fff}
 .d7st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:980px}
 .d7st>div{border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff;min-height:132px;display:flex;flex-direction:column;gap:6px}
 .d7st small{font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
@@ -1521,7 +1521,7 @@ function init7(){
   db.querySelectorAll(".d7chips button").forEach(b=>b.onclick=()=>{f=b.dataset.f;db.querySelectorAll(".d7chips button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw(true)});
   db.querySelectorAll(".d7bar").forEach(b=>{const on=()=>{hov=+b.dataset.k;stx()},off=()=>{hov=null;stx()};b.onmouseenter=on;b.onfocus=on;b.onmouseleave=off;b.onblur=off});
   draw(false);
-  document.querySelectorAll(".d7th button").forEach(b=>b.onclick=()=>{b.classList.add("on");b.setAttribute("aria-expanded","true")});
+  document.querySelectorAll(".d7th button").forEach(b=>b.onclick=()=>{b.classList.add("d7on");b.setAttribute("aria-expanded","true")});
 }
 
 /* ===== État ===== */
