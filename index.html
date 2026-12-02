@@ -1097,11 +1097,12 @@ const S = [
  cx:s=>cours7(s), init:()=>init7(),
  blocks:[
   {k:"w",t:"Échauffement",m:10,x:()=>img7()},
-  {k:"c",t:"Cours",m:45,sub:"Deux parties. <b>25 minutes sur les dashboards</b> (parties 1 à 8) : les concepts, à connaître, avec l’app inventée SalleLibre. Puis <b>20 minutes sur les outils</b> (parties 9 à 13) : IA, Community, plugins, Figma Make et export du code, que tu utilises tout de suite dans l’atelier. La partie 14 (dessiner un dashboard dans Figma) est un bonus facultatif."},
-  {k:"a",t:"Atelier A · Inventaire et outils",h:"Atelier A : ce qu’il manque, et avec quel outil",m:45,from:0,to:5,sub:"Ton app a déjà ses écrans principaux (tes onglets). Il lui manque des pages pour être complète. Tu fais la liste, puis tu prends en main les outils de la partie 2 du cours sur <b>ton</b> projet. Coche chaque étape quand elle est terminée."},
-  {k:"p",t:"Pause",m:10},
-  {k:"b",t:"Atelier B · Compléter l’app",h:"Atelier B : compléter ton app",m:55,from:5,to:11,sub:"Tu produis les pages manquantes avec l’outil de ton choix (Figma Make, un modèle de la Community, des plugins, ou à la main), puis tu les rends cohérentes avec ta charte et tu relies tout en prototype. La dernière étape est un bonus. Coche chaque étape quand elle est terminée."},
-  {k:"r",t:"Restitution",m:15,sub:"10 minutes en binôme : ton binôme fait le parcours complet de ton app sur le prototype, sans aide, et devine pour chaque page si elle vient de Make, de la Community ou de tes mains. S’il le devine, c’est que la page n’est pas encore assez harmonisée avec ta charte. Puis 5 minutes tous ensemble : 2 ou 3 apps projetées."}],
+  {k:"c",t:"Cours",m:80,sub:"1 h 30 de cours avec l’échauffement, en deux parties. <b>45 minutes sur les dashboards</b> (parties 1 à 8) : les concepts, à connaître, avec l’app inventée SalleLibre. Puis <b>35 minutes sur les outils</b> (parties 9 à 13) : IA, Community, plugins, Figma Make et export du code, que tu utiliseras dans les ateliers à la maison. La partie 14 (dessiner un dashboard dans Figma) est un bonus facultatif."},
+  {k:"p",t:"Pause",m:30},
+  {k:"q",t:"Quiz",h:"Quiz sur les séances 1 à 6",m:30},
+  {k:"a",t:"Atelier A · Inventaire et outils",h:"Atelier A : ce qu’il manque, et avec quel outil",m:0,home:true,from:0,to:5,sub:"<b>À faire à la maison.</b> Ton app a déjà ses écrans principaux (tes onglets). Il lui manque des pages pour être complète. Tu fais la liste, puis tu prends en main les outils de la partie 2 du cours sur <b>ton</b> projet. Coche chaque étape quand elle est terminée."},
+  {k:"b",t:"Atelier B · Compléter l’app",h:"Atelier B : compléter ton app",m:0,home:true,from:5,to:11,sub:"<b>À faire à la maison, après l’atelier A.</b> Tu produis les pages manquantes avec l’outil de ton choix (Figma Make, un modèle de la Community, des plugins, ou à la main), puis tu les rends cohérentes avec ta charte et tu relies tout en prototype. La dernière étape est un bonus. Coche chaque étape quand elle est terminée."},
+  {k:"r",t:"À retenir",h:"À retenir",m:0,sub:"L’essentiel de la séance, à relire avant de faire les ateliers à la maison."}],
  tp:["Dans ton fichier, crée une page « S7 ». Reprends ton arborescence (S6) et écris deux listes : les pages déjà dessinées (tes onglets) et les pages qui manquent. Pense à : connexion, inscription, profil, paramètres, page de détail, confirmation, notifications, états vides et erreurs.",
   "Pour chaque page manquante, écris l’outil que tu vas utiliser et pourquoi, avec le tableau « Quel outil pour quelle page ? » (partie 13) : modèle de la Community, Figma Make, plugin, ou à la main.",
   "Figma Community : trouve un UI kit ou un modèle d’écran utile pour ton app, sous licence libre. Ouvre-le (« Open in Figma »), copie dans ton fichier uniquement ce dont tu as besoin, et ajoute un post-it « Source : nom du fichier, auteur, lien ».",
@@ -2194,9 +2195,9 @@ function home(){
 
 function seance(i){
   const s=S[i], p=ph(s.p), n=i+1; setPhase(p); document.title=`Séance ${n} · ${s.t}`;
-  const B=blocksOf(s), isAt=b=>b.k==="a"||b.k==="b", hands=B.some(isAt), lastAt=B.filter(isAt).pop(), wide=B.length>4;
-  const H={w:"Échauffement",c:"Le cours",a:"Atelier Figma",b:"Atelier Figma",r:"Restitution et à retenir"};
-  let no=0; const head=b=>`<div class="sh"><span class="no">${String(++no).padStart(2,"0")}</span><h2>${b.h||H[b.k]}</h2><span class="min">${b.m} min</span></div>`;
+  const B=blocksOf(s), isAt=b=>b.k==="a"||b.k==="b", hands=B.some(b=>isAt(b)&&!b.home), lastAt=B.filter(isAt).pop(), wide=B.filter(b=>b.m||b.home).length>4;
+  const H={w:"Échauffement",c:"Le cours",q:"Quiz",a:"Atelier Figma",b:"Atelier Figma",r:"Restitution et à retenir"};
+  let no=0; const head=b=>`<div class="sh"><span class="no">${String(++no).padStart(2,"0")}</span><h2>${b.h||H[b.k]}</h2>${b.m?`<span class="min">${b.m} min</span>`:b.home?`<span class="min">🏠 À la maison</span>`:""}</div>`;
   const prev=S[i-1], next=S[i+1], prv=i===4?{h:"#atelier",t:AT_TITLE,l:"Atelier"}:prev&&{h:"#s"+(n-1),t:prev.t,l:"Séance précédente"}, nxt=i===3?{h:"#atelier",t:AT_TITLE,l:"Atelier"}:next&&{h:"#s"+(n+1),t:next.t,l:"Séance suivante"};
   const sec=b=>{
    if(b.k==="w")return `<section class="sec" id="w${n}">${head(b)}
@@ -2209,6 +2210,13 @@ function seance(i){
    <p class="sub">${b.sub||"Les idées à comprendre avant de passer à la pratique."}</p>
    ${s.cx?s.cx(s):`<div class="cards">${s.cours.map(c=>`<article class="cc"><h3>${c[0]}</h3><p>${c[1]}</p></article>`).join("")}</div>`}</section>`+
    (s.at?`<section class="sec"><div class="atcall"><div><b>🕵️ Atelier commun : l’enquête UX</b>Les ateliers des séances 2, 3 et 4 sont regroupés en un seul grand atelier de 2 h 30, à faire après la séance 4. Tu y travailleras l’acte ${i} : « ${s.at.title.split(" · ")[1]} ».</div><a class="btn dark" href="#atelier">Voir l’atelier</a></div></section>`:"");
+   if(b.k==="q")return `<section class="sec" id="q${n}">${head(b)}
+   <p class="sub">Après la pause, un quiz noté sur <b>toutes les séances passées</b> (1 à 6), sur Google Forms. Il est difficile : lis chaque question jusqu’au bout.</p>
+   <div class="cards">
+    <article class="cc"><h3>Avant de commencer</h3><p>Tu écris ton <b>nom et prénom</b> et ton <b>matricule</b> (chiffres seulement). Sans eux, ta note ne peut pas t’être attribuée.</p></article>
+    <article class="cc"><h3>Deux types de questions</h3><p>Une seule bonne réponse : <b>1 point</b>. Plusieurs bonnes réponses (cases à cocher) : <b>2 points</b>, seulement si tu coches toutes les bonnes et aucune fausse.</p></article>
+    <article class="cc"><h3>Correction automatique</h3><p>Ta note et les explications s’affichent dès que tu envoies le formulaire. Envoie-le une seule fois.</p></article></div>
+   ${s.quiz?`<p style="margin-top:18px"><a class="btn dark" href="${s.quiz}" target="_blank" rel="noopener">Ouvrir le quiz</a></p>`:`<p class="note">Le lien du quiz est donné en classe par ton enseignant.</p>`}</section>`;
    if(isAt(b)){const f=b.from||0,t=b.to==null?s.tp.length:b.to;
     return `<section class="sec" id="${b.k}${n}">${head(b)}
    <p class="sub">${b.sub||"On pratique ! Coche chaque étape quand elle est terminée."}</p>
@@ -2224,7 +2232,7 @@ function seance(i){
   app.innerHTML=`<header class="hero">
    <div class="ph2">Séance ${n} sur ${S.length} · ${p.t}</div>
    <h1>${s.t}</h1><p class="q">${s.acc}</p>
-   <nav class="tl${wide?" wide":""}" style="--n:${Math.max(4,B.length)}" aria-label="Déroulé de la séance"><div class="tbar" aria-hidden="true">${B.map(b=>`<i class="${b.k==="p"?"pz":(hands?isAt(b):b.k==="c")?"hot":""}" style="flex:${b.m}"></i>`).join("")}</div><div class="tcards">${B.map(b=>b.k==="p"?`<span class="pz"><b>☕ ${b.t}</b><span>${b.m} min</span></span>`:`<a href="#${b.k}${n}"><b>${b.t}</b><span>${b.m} min</span></a>`).join("")}</div></nav>
+   <nav class="tl${wide?" wide":""}" style="--n:${Math.max(4,B.filter(b=>b.m||b.home).length)}" aria-label="Déroulé de la séance"><div class="tbar" aria-hidden="true">${B.filter(b=>b.m).map(b=>`<i class="${b.k==="p"?"pz":(hands?isAt(b):b.k==="c")?"hot":""}" style="flex:${b.m}"></i>`).join("")}</div><div class="tcards">${B.filter(b=>b.m||b.home).map(b=>b.k==="p"?`<span class="pz"><b>☕ ${b.t}</b><span>${b.m} min</span></span>`:`<a href="#${b.k}${n}"><b>${b.t}</b><span>${b.m?b.m+" min":"🏠 À la maison"}</span></a>`).join("")}</div></nav>
   </header>
   ${B.map(sec).join("\n")}
   <nav class="pn" aria-label="Séances voisines">
